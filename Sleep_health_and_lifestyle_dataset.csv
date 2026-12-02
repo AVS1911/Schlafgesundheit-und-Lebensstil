@@ -1,375 +1,4489 @@
-Person ID,Gender,Age,Occupation,Sleep Duration,Quality of Sleep,Physical Activity Level,Stress Level,BMI Category,Blood Pressure,Heart Rate,Daily Steps,Sleep Disorder
-1,Male,27,Software Engineer,6.1,6,42,6,Overweight,126/83,77,4200,None
-2,Male,28,Doctor,6.2,6,60,8,Normal,125/80,75,10000,None
-3,Male,28,Doctor,6.2,6,60,8,Normal,125/80,75,10000,None
-4,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90,85,3000,Sleep Apnea
-5,Male,28,Sales Representative,5.9,4,30,8,Obese,140/90,85,3000,Sleep Apnea
-6,Male,28,Software Engineer,5.9,4,30,8,Obese,140/90,85,3000,Insomnia
-7,Male,29,Teacher,6.3,6,40,7,Obese,140/90,82,3500,Insomnia
-8,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
-9,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
-10,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
-11,Male,29,Doctor,6.1,6,30,8,Normal,120/80,70,8000,None
-12,Male,29,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
-13,Male,29,Doctor,6.1,6,30,8,Normal,120/80,70,8000,None
-14,Male,29,Doctor,6,6,30,8,Normal,120/80,70,8000,None
-15,Male,29,Doctor,6,6,30,8,Normal,120/80,70,8000,None
-16,Male,29,Doctor,6,6,30,8,Normal,120/80,70,8000,None
-17,Female,29,Nurse,6.5,5,40,7,Normal Weight,132/87,80,4000,Sleep Apnea
-18,Male,29,Doctor,6,6,30,8,Normal,120/80,70,8000,Sleep Apnea
-19,Female,29,Nurse,6.5,5,40,7,Normal Weight,132/87,80,4000,Insomnia
-20,Male,30,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None
-21,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-22,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-23,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-24,Male,30,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-25,Male,30,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
-26,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None
-27,Male,30,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
-28,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None
-29,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None
-30,Male,30,Doctor,7.9,7,75,6,Normal,120/80,70,8000,None
-31,Female,30,Nurse,6.4,5,35,7,Normal Weight,130/86,78,4100,Sleep Apnea
-32,Female,30,Nurse,6.4,5,35,7,Normal Weight,130/86,78,4100,Insomnia
-33,Female,31,Nurse,7.9,8,75,4,Normal Weight,117/76,69,6800,None
-34,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
-35,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-36,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
-37,Male,31,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
-38,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None
-39,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None
-40,Male,31,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None
-41,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-42,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-43,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-44,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
-45,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-46,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
-47,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-48,Male,31,Doctor,7.8,7,75,6,Normal,120/80,70,8000,None
-49,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-50,Male,31,Doctor,7.7,7,75,6,Normal,120/80,70,8000,Sleep Apnea
-51,Male,32,Engineer,7.5,8,45,3,Normal,120/80,70,8000,None
-52,Male,32,Engineer,7.5,8,45,3,Normal,120/80,70,8000,None
-53,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-54,Male,32,Doctor,7.6,7,75,6,Normal,120/80,70,8000,None
-55,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-56,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-57,Male,32,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-58,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-59,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-60,Male,32,Doctor,7.7,7,75,6,Normal,120/80,70,8000,None
-61,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-62,Male,32,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-63,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None
-64,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None
-65,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None
-66,Male,32,Doctor,6.2,6,30,8,Normal,125/80,72,5000,None
-67,Male,32,Accountant,7.2,8,50,6,Normal Weight,118/76,68,7000,None
-68,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,Insomnia
-69,Female,33,Scientist,6.2,6,50,6,Overweight,128/85,76,5500,None
-70,Female,33,Scientist,6.2,6,50,6,Overweight,128/85,76,5500,None
-71,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
-72,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
-73,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
-74,Male,33,Doctor,6.1,6,30,8,Normal,125/80,72,5000,None
-75,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-76,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-77,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-78,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-79,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-80,Male,33,Doctor,6,6,30,8,Normal,125/80,72,5000,None
-81,Female,34,Scientist,5.8,4,32,8,Overweight,131/86,81,5200,Sleep Apnea
-82,Female,34,Scientist,5.8,4,32,8,Overweight,131/86,81,5200,Sleep Apnea
-83,Male,35,Teacher,6.7,7,40,5,Overweight,128/84,70,5600,None
-84,Male,35,Teacher,6.7,7,40,5,Overweight,128/84,70,5600,None
-85,Male,35,Software Engineer,7.5,8,60,5,Normal Weight,120/80,70,8000,None
-86,Female,35,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-87,Male,35,Engineer,7.2,8,60,4,Normal,125/80,65,5000,None
-88,Male,35,Engineer,7.2,8,60,4,Normal,125/80,65,5000,None
-89,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None
-90,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None
-91,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None
-92,Male,35,Engineer,7.3,8,60,4,Normal,125/80,65,5000,None
-93,Male,35,Software Engineer,7.5,8,60,5,Normal Weight,120/80,70,8000,None
-94,Male,35,Lawyer,7.4,7,60,5,Obese,135/88,84,3300,Sleep Apnea
-95,Female,36,Accountant,7.2,8,60,4,Normal,115/75,68,7000,Insomnia
-96,Female,36,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
-97,Female,36,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-98,Female,36,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
-99,Female,36,Teacher,7.1,8,60,4,Normal,115/75,68,7000,None
-100,Female,36,Teacher,7.1,8,60,4,Normal,115/75,68,7000,None
-101,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,None
-102,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,None
-103,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,None
-104,Male,36,Teacher,6.6,5,35,7,Overweight,129/84,74,4800,Sleep Apnea
-105,Female,36,Teacher,7.2,8,60,4,Normal,115/75,68,7000,Sleep Apnea
-106,Male,36,Teacher,6.6,5,35,7,Overweight,129/84,74,4800,Insomnia
-107,Female,37,Nurse,6.1,6,42,6,Overweight,126/83,77,4200,None
-108,Male,37,Engineer,7.8,8,70,4,Normal Weight,120/80,68,7000,None
-109,Male,37,Engineer,7.8,8,70,4,Normal Weight,120/80,68,7000,None
-110,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,None
-111,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-112,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,None
-113,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-114,Male,37,Lawyer,7.4,8,60,5,Normal,130/85,68,8000,None
-115,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-116,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-117,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-118,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-119,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-120,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-121,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-122,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-123,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-124,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-125,Female,37,Accountant,7.2,8,60,4,Normal,115/75,68,7000,None
-126,Female,37,Nurse,7.5,8,60,4,Normal Weight,120/80,70,8000,None
-127,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
-128,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
-129,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
-130,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
-131,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
-132,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
-133,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
-134,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
-135,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
-136,Male,38,Lawyer,7.3,8,60,5,Normal,130/85,68,8000,None
-137,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
-138,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,None
-139,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
-140,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,None
-141,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
-142,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,None
-143,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
-144,Female,38,Accountant,7.1,8,60,4,Normal,115/75,68,7000,None
-145,Male,38,Lawyer,7.1,8,60,5,Normal,130/85,68,8000,Sleep Apnea
-146,Female,38,Lawyer,7.4,7,60,5,Obese,135/88,84,3300,Sleep Apnea
-147,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,Insomnia
-148,Male,39,Engineer,6.5,5,40,7,Overweight,132/87,80,4000,Insomnia
-149,Female,39,Lawyer,6.9,7,50,6,Normal Weight,128/85,75,5500,None
-150,Female,39,Accountant,8,9,80,3,Normal Weight,115/78,67,7500,None
-151,Female,39,Accountant,8,9,80,3,Normal Weight,115/78,67,7500,None
-152,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
-153,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
-154,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
-155,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
-156,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
-157,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
-158,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
-159,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
-160,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
-161,Male,39,Lawyer,7.2,8,60,5,Normal,130/85,68,8000,None
-162,Female,40,Accountant,7.2,8,55,6,Normal Weight,119/77,73,7300,None
-163,Female,40,Accountant,7.2,8,55,6,Normal Weight,119/77,73,7300,None
-164,Male,40,Lawyer,7.9,8,90,5,Normal,130/85,68,8000,None
-165,Male,40,Lawyer,7.9,8,90,5,Normal,130/85,68,8000,None
-166,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,Insomnia
-167,Male,41,Engineer,7.3,8,70,6,Normal Weight,121/79,72,6200,None
-168,Male,41,Lawyer,7.1,7,55,6,Overweight,125/82,72,6000,None
-169,Male,41,Lawyer,7.1,7,55,6,Overweight,125/82,72,6000,None
-170,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None
-171,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None
-172,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None
-173,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None
-174,Male,41,Lawyer,7.7,8,90,5,Normal,130/85,70,8000,None
-175,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,None
-176,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,None
-177,Male,41,Lawyer,7.6,8,90,5,Normal,130/85,70,8000,None
-178,Male,42,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-179,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
-180,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
-181,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
-182,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
-183,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
-184,Male,42,Lawyer,7.8,8,90,5,Normal,130/85,70,8000,None
-185,Female,42,Teacher,6.8,6,45,7,Overweight,130/85,78,5000,Sleep Apnea
-186,Female,42,Teacher,6.8,6,45,7,Overweight,130/85,78,5000,Sleep Apnea
-187,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia
-188,Male,43,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-189,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia
-190,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-191,Female,43,Teacher,6.7,7,45,4,Overweight,135/90,65,6000,Insomnia
-192,Male,43,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
-193,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-194,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-195,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-196,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-197,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-198,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-199,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-200,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-201,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Insomnia
-202,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Insomnia
-203,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Insomnia
-204,Male,43,Engineer,6.9,6,47,7,Normal Weight,117/76,69,6800,None
-205,Male,43,Engineer,7.6,8,75,4,Overweight,122/80,68,6800,None
-206,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None
-207,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None
-208,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None
-209,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None
-210,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
-211,Male,43,Engineer,7.7,8,90,5,Normal,130/85,70,8000,None
-212,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
-213,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
-214,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
-215,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
-216,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
-217,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
-218,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,None
-219,Male,43,Engineer,7.8,8,90,5,Normal,130/85,70,8000,Sleep Apnea
-220,Male,43,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,Sleep Apnea
-221,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-222,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
-223,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-224,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
-225,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-226,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-227,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-228,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-229,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-230,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-231,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-232,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-233,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-234,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-235,Female,44,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-236,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-237,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
-238,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
-239,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-240,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
-241,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
-242,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-243,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,Insomnia
-244,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
-245,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-246,Female,44,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
-247,Male,44,Salesperson,6.3,6,45,7,Overweight,130/85,72,6000,Insomnia
-248,Male,44,Engineer,6.8,7,45,7,Overweight,130/85,78,5000,Insomnia
-249,Male,44,Salesperson,6.4,6,45,7,Overweight,130/85,72,6000,None
-250,Male,44,Salesperson,6.5,6,45,7,Overweight,130/85,72,6000,None
-251,Female,45,Teacher,6.8,7,30,6,Overweight,135/90,65,6000,Insomnia
-252,Female,45,Teacher,6.8,7,30,6,Overweight,135/90,65,6000,Insomnia
-253,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
-254,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
-255,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
-256,Female,45,Teacher,6.5,7,45,4,Overweight,135/90,65,6000,Insomnia
-257,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-258,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-259,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-260,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-261,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,Insomnia
-262,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,None
-263,Female,45,Teacher,6.6,7,45,4,Overweight,135/90,65,6000,None
-264,Female,45,Manager,6.9,7,55,5,Overweight,125/82,75,5500,None
-265,Male,48,Doctor,7.3,7,65,5,Obese,142/92,83,3500,Insomnia
-266,Female,48,Nurse,5.9,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-267,Male,48,Doctor,7.3,7,65,5,Obese,142/92,83,3500,Insomnia
-268,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,None
-269,Female,49,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-270,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-271,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-272,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-273,Female,49,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-274,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-275,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-276,Female,49,Nurse,6.2,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-277,Male,49,Doctor,8.1,9,85,3,Obese,139/91,86,3700,Sleep Apnea
-278,Male,49,Doctor,8.1,9,85,3,Obese,139/91,86,3700,Sleep Apnea
-279,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Insomnia
-280,Female,50,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None
-281,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,None
-282,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-283,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-284,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-285,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-286,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-287,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-288,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-289,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-290,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-291,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-292,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-293,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-294,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-295,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-296,Female,50,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-297,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-298,Female,50,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-299,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-300,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-301,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-302,Female,51,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-303,Female,51,Nurse,7.1,7,55,6,Normal Weight,125/82,72,6000,None
-304,Female,51,Nurse,6,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-305,Female,51,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-306,Female,51,Nurse,6.1,6,90,8,Overweight,140/95,75,10000,Sleep Apnea
-307,Female,52,Accountant,6.5,7,45,7,Overweight,130/85,72,6000,Insomnia
-308,Female,52,Accountant,6.5,7,45,7,Overweight,130/85,72,6000,Insomnia
-309,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia
-310,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia
-311,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia
-312,Female,52,Accountant,6.6,7,45,7,Overweight,130/85,72,6000,Insomnia
-313,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-314,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-315,Female,52,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-316,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,Insomnia
-317,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-318,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-319,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-320,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-321,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-322,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-323,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-324,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-325,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None
-326,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-327,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None
-328,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-329,Female,53,Engineer,8.3,9,30,3,Normal,125/80,65,5000,None
-330,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-331,Female,53,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-332,Female,53,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-333,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-334,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-335,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-336,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-337,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-338,Female,54,Engineer,8.4,9,30,3,Normal,125/80,65,5000,None
-339,Female,54,Engineer,8.5,9,30,3,Normal,125/80,65,5000,None
-340,Female,55,Nurse,8.1,9,75,4,Overweight,140/95,72,5000,Sleep Apnea
-341,Female,55,Nurse,8.1,9,75,4,Overweight,140/95,72,5000,Sleep Apnea
-342,Female,56,Doctor,8.2,9,90,3,Normal Weight,118/75,65,10000,None
-343,Female,56,Doctor,8.2,9,90,3,Normal Weight,118/75,65,10000,None
-344,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,None
-345,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-346,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-347,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-348,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-349,Female,57,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-350,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-351,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-352,Female,57,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-353,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-354,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-355,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-356,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-357,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-358,Female,58,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-359,Female,59,Nurse,8,9,75,3,Overweight,140/95,68,7000,None
-360,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,None
-361,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-362,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-363,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-364,Female,59,Nurse,8.2,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-365,Female,59,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-366,Female,59,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-367,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-368,Female,59,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-369,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-370,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-371,Female,59,Nurse,8,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-372,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-373,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
-374,Female,59,Nurse,8.1,9,75,3,Overweight,140/95,68,7000,Sleep Apnea
+Person ID,Merkmal,Wert
+1,Gender,Male
+2,Gender,Male
+3,Gender,Male
+4,Gender,Male
+5,Gender,Male
+6,Gender,Male
+7,Gender,Male
+8,Gender,Male
+9,Gender,Male
+10,Gender,Male
+11,Gender,Male
+12,Gender,Male
+13,Gender,Male
+14,Gender,Male
+15,Gender,Male
+16,Gender,Male
+17,Gender,Female
+18,Gender,Male
+19,Gender,Female
+20,Gender,Male
+21,Gender,Male
+22,Gender,Male
+23,Gender,Male
+24,Gender,Male
+25,Gender,Male
+26,Gender,Male
+27,Gender,Male
+28,Gender,Male
+29,Gender,Male
+30,Gender,Male
+31,Gender,Female
+32,Gender,Female
+33,Gender,Female
+34,Gender,Male
+35,Gender,Male
+36,Gender,Male
+37,Gender,Male
+38,Gender,Male
+39,Gender,Male
+40,Gender,Male
+41,Gender,Male
+42,Gender,Male
+43,Gender,Male
+44,Gender,Male
+45,Gender,Male
+46,Gender,Male
+47,Gender,Male
+48,Gender,Male
+49,Gender,Male
+50,Gender,Male
+51,Gender,Male
+52,Gender,Male
+53,Gender,Male
+54,Gender,Male
+55,Gender,Male
+56,Gender,Male
+57,Gender,Male
+58,Gender,Male
+59,Gender,Male
+60,Gender,Male
+61,Gender,Male
+62,Gender,Male
+63,Gender,Male
+64,Gender,Male
+65,Gender,Male
+66,Gender,Male
+67,Gender,Male
+68,Gender,Male
+69,Gender,Female
+70,Gender,Female
+71,Gender,Male
+72,Gender,Male
+73,Gender,Male
+74,Gender,Male
+75,Gender,Male
+76,Gender,Male
+77,Gender,Male
+78,Gender,Male
+79,Gender,Male
+80,Gender,Male
+81,Gender,Female
+82,Gender,Female
+83,Gender,Male
+84,Gender,Male
+85,Gender,Male
+86,Gender,Female
+87,Gender,Male
+88,Gender,Male
+89,Gender,Male
+90,Gender,Male
+91,Gender,Male
+92,Gender,Male
+93,Gender,Male
+94,Gender,Male
+95,Gender,Female
+96,Gender,Female
+97,Gender,Female
+98,Gender,Female
+99,Gender,Female
+100,Gender,Female
+101,Gender,Female
+102,Gender,Female
+103,Gender,Female
+104,Gender,Male
+105,Gender,Female
+106,Gender,Male
+107,Gender,Female
+108,Gender,Male
+109,Gender,Male
+110,Gender,Male
+111,Gender,Female
+112,Gender,Male
+113,Gender,Female
+114,Gender,Male
+115,Gender,Female
+116,Gender,Female
+117,Gender,Female
+118,Gender,Female
+119,Gender,Female
+120,Gender,Female
+121,Gender,Female
+122,Gender,Female
+123,Gender,Female
+124,Gender,Female
+125,Gender,Female
+126,Gender,Female
+127,Gender,Male
+128,Gender,Female
+129,Gender,Male
+130,Gender,Male
+131,Gender,Female
+132,Gender,Male
+133,Gender,Male
+134,Gender,Female
+135,Gender,Male
+136,Gender,Male
+137,Gender,Female
+138,Gender,Male
+139,Gender,Female
+140,Gender,Male
+141,Gender,Female
+142,Gender,Male
+143,Gender,Female
+144,Gender,Female
+145,Gender,Male
+146,Gender,Female
+147,Gender,Male
+148,Gender,Male
+149,Gender,Female
+150,Gender,Female
+151,Gender,Female
+152,Gender,Male
+153,Gender,Male
+154,Gender,Male
+155,Gender,Male
+156,Gender,Male
+157,Gender,Male
+158,Gender,Male
+159,Gender,Male
+160,Gender,Male
+161,Gender,Male
+162,Gender,Female
+163,Gender,Female
+164,Gender,Male
+165,Gender,Male
+166,Gender,Male
+167,Gender,Male
+168,Gender,Male
+169,Gender,Male
+170,Gender,Male
+171,Gender,Male
+172,Gender,Male
+173,Gender,Male
+174,Gender,Male
+175,Gender,Male
+176,Gender,Male
+177,Gender,Male
+178,Gender,Male
+179,Gender,Male
+180,Gender,Male
+181,Gender,Male
+182,Gender,Male
+183,Gender,Male
+184,Gender,Male
+185,Gender,Female
+186,Gender,Female
+187,Gender,Female
+188,Gender,Male
+189,Gender,Female
+190,Gender,Male
+191,Gender,Female
+192,Gender,Male
+193,Gender,Male
+194,Gender,Male
+195,Gender,Male
+196,Gender,Male
+197,Gender,Male
+198,Gender,Male
+199,Gender,Male
+200,Gender,Male
+201,Gender,Male
+202,Gender,Male
+203,Gender,Male
+204,Gender,Male
+205,Gender,Male
+206,Gender,Male
+207,Gender,Male
+208,Gender,Male
+209,Gender,Male
+210,Gender,Male
+211,Gender,Male
+212,Gender,Male
+213,Gender,Male
+214,Gender,Male
+215,Gender,Male
+216,Gender,Male
+217,Gender,Male
+218,Gender,Male
+219,Gender,Male
+220,Gender,Male
+221,Gender,Female
+222,Gender,Male
+223,Gender,Male
+224,Gender,Male
+225,Gender,Female
+226,Gender,Male
+227,Gender,Female
+228,Gender,Male
+229,Gender,Female
+230,Gender,Male
+231,Gender,Female
+232,Gender,Male
+233,Gender,Female
+234,Gender,Male
+235,Gender,Female
+236,Gender,Male
+237,Gender,Male
+238,Gender,Female
+239,Gender,Male
+240,Gender,Male
+241,Gender,Female
+242,Gender,Male
+243,Gender,Male
+244,Gender,Female
+245,Gender,Male
+246,Gender,Female
+247,Gender,Male
+248,Gender,Male
+249,Gender,Male
+250,Gender,Male
+251,Gender,Female
+252,Gender,Female
+253,Gender,Female
+254,Gender,Female
+255,Gender,Female
+256,Gender,Female
+257,Gender,Female
+258,Gender,Female
+259,Gender,Female
+260,Gender,Female
+261,Gender,Female
+262,Gender,Female
+263,Gender,Female
+264,Gender,Female
+265,Gender,Male
+266,Gender,Female
+267,Gender,Male
+268,Gender,Female
+269,Gender,Female
+270,Gender,Female
+271,Gender,Female
+272,Gender,Female
+273,Gender,Female
+274,Gender,Female
+275,Gender,Female
+276,Gender,Female
+277,Gender,Male
+278,Gender,Male
+279,Gender,Female
+280,Gender,Female
+281,Gender,Female
+282,Gender,Female
+283,Gender,Female
+284,Gender,Female
+285,Gender,Female
+286,Gender,Female
+287,Gender,Female
+288,Gender,Female
+289,Gender,Female
+290,Gender,Female
+291,Gender,Female
+292,Gender,Female
+293,Gender,Female
+294,Gender,Female
+295,Gender,Female
+296,Gender,Female
+297,Gender,Female
+298,Gender,Female
+299,Gender,Female
+300,Gender,Female
+301,Gender,Female
+302,Gender,Female
+303,Gender,Female
+304,Gender,Female
+305,Gender,Female
+306,Gender,Female
+307,Gender,Female
+308,Gender,Female
+309,Gender,Female
+310,Gender,Female
+311,Gender,Female
+312,Gender,Female
+313,Gender,Female
+314,Gender,Female
+315,Gender,Female
+316,Gender,Female
+317,Gender,Female
+318,Gender,Female
+319,Gender,Female
+320,Gender,Female
+321,Gender,Female
+322,Gender,Female
+323,Gender,Female
+324,Gender,Female
+325,Gender,Female
+326,Gender,Female
+327,Gender,Female
+328,Gender,Female
+329,Gender,Female
+330,Gender,Female
+331,Gender,Female
+332,Gender,Female
+333,Gender,Female
+334,Gender,Female
+335,Gender,Female
+336,Gender,Female
+337,Gender,Female
+338,Gender,Female
+339,Gender,Female
+340,Gender,Female
+341,Gender,Female
+342,Gender,Female
+343,Gender,Female
+344,Gender,Female
+345,Gender,Female
+346,Gender,Female
+347,Gender,Female
+348,Gender,Female
+349,Gender,Female
+350,Gender,Female
+351,Gender,Female
+352,Gender,Female
+353,Gender,Female
+354,Gender,Female
+355,Gender,Female
+356,Gender,Female
+357,Gender,Female
+358,Gender,Female
+359,Gender,Female
+360,Gender,Female
+361,Gender,Female
+362,Gender,Female
+363,Gender,Female
+364,Gender,Female
+365,Gender,Female
+366,Gender,Female
+367,Gender,Female
+368,Gender,Female
+369,Gender,Female
+370,Gender,Female
+371,Gender,Female
+372,Gender,Female
+373,Gender,Female
+374,Gender,Female
+1,Age,27
+2,Age,28
+3,Age,28
+4,Age,28
+5,Age,28
+6,Age,28
+7,Age,29
+8,Age,29
+9,Age,29
+10,Age,29
+11,Age,29
+12,Age,29
+13,Age,29
+14,Age,29
+15,Age,29
+16,Age,29
+17,Age,29
+18,Age,29
+19,Age,29
+20,Age,30
+21,Age,30
+22,Age,30
+23,Age,30
+24,Age,30
+25,Age,30
+26,Age,30
+27,Age,30
+28,Age,30
+29,Age,30
+30,Age,30
+31,Age,30
+32,Age,30
+33,Age,31
+34,Age,31
+35,Age,31
+36,Age,31
+37,Age,31
+38,Age,31
+39,Age,31
+40,Age,31
+41,Age,31
+42,Age,31
+43,Age,31
+44,Age,31
+45,Age,31
+46,Age,31
+47,Age,31
+48,Age,31
+49,Age,31
+50,Age,31
+51,Age,32
+52,Age,32
+53,Age,32
+54,Age,32
+55,Age,32
+56,Age,32
+57,Age,32
+58,Age,32
+59,Age,32
+60,Age,32
+61,Age,32
+62,Age,32
+63,Age,32
+64,Age,32
+65,Age,32
+66,Age,32
+67,Age,32
+68,Age,33
+69,Age,33
+70,Age,33
+71,Age,33
+72,Age,33
+73,Age,33
+74,Age,33
+75,Age,33
+76,Age,33
+77,Age,33
+78,Age,33
+79,Age,33
+80,Age,33
+81,Age,34
+82,Age,34
+83,Age,35
+84,Age,35
+85,Age,35
+86,Age,35
+87,Age,35
+88,Age,35
+89,Age,35
+90,Age,35
+91,Age,35
+92,Age,35
+93,Age,35
+94,Age,35
+95,Age,36
+96,Age,36
+97,Age,36
+98,Age,36
+99,Age,36
+100,Age,36
+101,Age,36
+102,Age,36
+103,Age,36
+104,Age,36
+105,Age,36
+106,Age,36
+107,Age,37
+108,Age,37
+109,Age,37
+110,Age,37
+111,Age,37
+112,Age,37
+113,Age,37
+114,Age,37
+115,Age,37
+116,Age,37
+117,Age,37
+118,Age,37
+119,Age,37
+120,Age,37
+121,Age,37
+122,Age,37
+123,Age,37
+124,Age,37
+125,Age,37
+126,Age,37
+127,Age,38
+128,Age,38
+129,Age,38
+130,Age,38
+131,Age,38
+132,Age,38
+133,Age,38
+134,Age,38
+135,Age,38
+136,Age,38
+137,Age,38
+138,Age,38
+139,Age,38
+140,Age,38
+141,Age,38
+142,Age,38
+143,Age,38
+144,Age,38
+145,Age,38
+146,Age,38
+147,Age,39
+148,Age,39
+149,Age,39
+150,Age,39
+151,Age,39
+152,Age,39
+153,Age,39
+154,Age,39
+155,Age,39
+156,Age,39
+157,Age,39
+158,Age,39
+159,Age,39
+160,Age,39
+161,Age,39
+162,Age,40
+163,Age,40
+164,Age,40
+165,Age,40
+166,Age,41
+167,Age,41
+168,Age,41
+169,Age,41
+170,Age,41
+171,Age,41
+172,Age,41
+173,Age,41
+174,Age,41
+175,Age,41
+176,Age,41
+177,Age,41
+178,Age,42
+179,Age,42
+180,Age,42
+181,Age,42
+182,Age,42
+183,Age,42
+184,Age,42
+185,Age,42
+186,Age,42
+187,Age,43
+188,Age,43
+189,Age,43
+190,Age,43
+191,Age,43
+192,Age,43
+193,Age,43
+194,Age,43
+195,Age,43
+196,Age,43
+197,Age,43
+198,Age,43
+199,Age,43
+200,Age,43
+201,Age,43
+202,Age,43
+203,Age,43
+204,Age,43
+205,Age,43
+206,Age,43
+207,Age,43
+208,Age,43
+209,Age,43
+210,Age,43
+211,Age,43
+212,Age,43
+213,Age,43
+214,Age,43
+215,Age,43
+216,Age,43
+217,Age,43
+218,Age,43
+219,Age,43
+220,Age,43
+221,Age,44
+222,Age,44
+223,Age,44
+224,Age,44
+225,Age,44
+226,Age,44
+227,Age,44
+228,Age,44
+229,Age,44
+230,Age,44
+231,Age,44
+232,Age,44
+233,Age,44
+234,Age,44
+235,Age,44
+236,Age,44
+237,Age,44
+238,Age,44
+239,Age,44
+240,Age,44
+241,Age,44
+242,Age,44
+243,Age,44
+244,Age,44
+245,Age,44
+246,Age,44
+247,Age,44
+248,Age,44
+249,Age,44
+250,Age,44
+251,Age,45
+252,Age,45
+253,Age,45
+254,Age,45
+255,Age,45
+256,Age,45
+257,Age,45
+258,Age,45
+259,Age,45
+260,Age,45
+261,Age,45
+262,Age,45
+263,Age,45
+264,Age,45
+265,Age,48
+266,Age,48
+267,Age,48
+268,Age,49
+269,Age,49
+270,Age,49
+271,Age,49
+272,Age,49
+273,Age,49
+274,Age,49
+275,Age,49
+276,Age,49
+277,Age,49
+278,Age,49
+279,Age,50
+280,Age,50
+281,Age,50
+282,Age,50
+283,Age,50
+284,Age,50
+285,Age,50
+286,Age,50
+287,Age,50
+288,Age,50
+289,Age,50
+290,Age,50
+291,Age,50
+292,Age,50
+293,Age,50
+294,Age,50
+295,Age,50
+296,Age,50
+297,Age,50
+298,Age,50
+299,Age,51
+300,Age,51
+301,Age,51
+302,Age,51
+303,Age,51
+304,Age,51
+305,Age,51
+306,Age,51
+307,Age,52
+308,Age,52
+309,Age,52
+310,Age,52
+311,Age,52
+312,Age,52
+313,Age,52
+314,Age,52
+315,Age,52
+316,Age,53
+317,Age,53
+318,Age,53
+319,Age,53
+320,Age,53
+321,Age,53
+322,Age,53
+323,Age,53
+324,Age,53
+325,Age,53
+326,Age,53
+327,Age,53
+328,Age,53
+329,Age,53
+330,Age,53
+331,Age,53
+332,Age,53
+333,Age,54
+334,Age,54
+335,Age,54
+336,Age,54
+337,Age,54
+338,Age,54
+339,Age,54
+340,Age,55
+341,Age,55
+342,Age,56
+343,Age,56
+344,Age,57
+345,Age,57
+346,Age,57
+347,Age,57
+348,Age,57
+349,Age,57
+350,Age,57
+351,Age,57
+352,Age,57
+353,Age,58
+354,Age,58
+355,Age,58
+356,Age,58
+357,Age,58
+358,Age,58
+359,Age,59
+360,Age,59
+361,Age,59
+362,Age,59
+363,Age,59
+364,Age,59
+365,Age,59
+366,Age,59
+367,Age,59
+368,Age,59
+369,Age,59
+370,Age,59
+371,Age,59
+372,Age,59
+373,Age,59
+374,Age,59
+1,Occupation,Software Engineer
+2,Occupation,Doctor
+3,Occupation,Doctor
+4,Occupation,Sales Representative
+5,Occupation,Sales Representative
+6,Occupation,Software Engineer
+7,Occupation,Teacher
+8,Occupation,Doctor
+9,Occupation,Doctor
+10,Occupation,Doctor
+11,Occupation,Doctor
+12,Occupation,Doctor
+13,Occupation,Doctor
+14,Occupation,Doctor
+15,Occupation,Doctor
+16,Occupation,Doctor
+17,Occupation,Nurse
+18,Occupation,Doctor
+19,Occupation,Nurse
+20,Occupation,Doctor
+21,Occupation,Doctor
+22,Occupation,Doctor
+23,Occupation,Doctor
+24,Occupation,Doctor
+25,Occupation,Doctor
+26,Occupation,Doctor
+27,Occupation,Doctor
+28,Occupation,Doctor
+29,Occupation,Doctor
+30,Occupation,Doctor
+31,Occupation,Nurse
+32,Occupation,Nurse
+33,Occupation,Nurse
+34,Occupation,Doctor
+35,Occupation,Doctor
+36,Occupation,Doctor
+37,Occupation,Doctor
+38,Occupation,Doctor
+39,Occupation,Doctor
+40,Occupation,Doctor
+41,Occupation,Doctor
+42,Occupation,Doctor
+43,Occupation,Doctor
+44,Occupation,Doctor
+45,Occupation,Doctor
+46,Occupation,Doctor
+47,Occupation,Doctor
+48,Occupation,Doctor
+49,Occupation,Doctor
+50,Occupation,Doctor
+51,Occupation,Engineer
+52,Occupation,Engineer
+53,Occupation,Doctor
+54,Occupation,Doctor
+55,Occupation,Doctor
+56,Occupation,Doctor
+57,Occupation,Doctor
+58,Occupation,Doctor
+59,Occupation,Doctor
+60,Occupation,Doctor
+61,Occupation,Doctor
+62,Occupation,Doctor
+63,Occupation,Doctor
+64,Occupation,Doctor
+65,Occupation,Doctor
+66,Occupation,Doctor
+67,Occupation,Accountant
+68,Occupation,Doctor
+69,Occupation,Scientist
+70,Occupation,Scientist
+71,Occupation,Doctor
+72,Occupation,Doctor
+73,Occupation,Doctor
+74,Occupation,Doctor
+75,Occupation,Doctor
+76,Occupation,Doctor
+77,Occupation,Doctor
+78,Occupation,Doctor
+79,Occupation,Doctor
+80,Occupation,Doctor
+81,Occupation,Scientist
+82,Occupation,Scientist
+83,Occupation,Teacher
+84,Occupation,Teacher
+85,Occupation,Software Engineer
+86,Occupation,Accountant
+87,Occupation,Engineer
+88,Occupation,Engineer
+89,Occupation,Engineer
+90,Occupation,Engineer
+91,Occupation,Engineer
+92,Occupation,Engineer
+93,Occupation,Software Engineer
+94,Occupation,Lawyer
+95,Occupation,Accountant
+96,Occupation,Accountant
+97,Occupation,Accountant
+98,Occupation,Accountant
+99,Occupation,Teacher
+100,Occupation,Teacher
+101,Occupation,Teacher
+102,Occupation,Teacher
+103,Occupation,Teacher
+104,Occupation,Teacher
+105,Occupation,Teacher
+106,Occupation,Teacher
+107,Occupation,Nurse
+108,Occupation,Engineer
+109,Occupation,Engineer
+110,Occupation,Lawyer
+111,Occupation,Accountant
+112,Occupation,Lawyer
+113,Occupation,Accountant
+114,Occupation,Lawyer
+115,Occupation,Accountant
+116,Occupation,Accountant
+117,Occupation,Accountant
+118,Occupation,Accountant
+119,Occupation,Accountant
+120,Occupation,Accountant
+121,Occupation,Accountant
+122,Occupation,Accountant
+123,Occupation,Accountant
+124,Occupation,Accountant
+125,Occupation,Accountant
+126,Occupation,Nurse
+127,Occupation,Lawyer
+128,Occupation,Accountant
+129,Occupation,Lawyer
+130,Occupation,Lawyer
+131,Occupation,Accountant
+132,Occupation,Lawyer
+133,Occupation,Lawyer
+134,Occupation,Accountant
+135,Occupation,Lawyer
+136,Occupation,Lawyer
+137,Occupation,Accountant
+138,Occupation,Lawyer
+139,Occupation,Accountant
+140,Occupation,Lawyer
+141,Occupation,Accountant
+142,Occupation,Lawyer
+143,Occupation,Accountant
+144,Occupation,Accountant
+145,Occupation,Lawyer
+146,Occupation,Lawyer
+147,Occupation,Lawyer
+148,Occupation,Engineer
+149,Occupation,Lawyer
+150,Occupation,Accountant
+151,Occupation,Accountant
+152,Occupation,Lawyer
+153,Occupation,Lawyer
+154,Occupation,Lawyer
+155,Occupation,Lawyer
+156,Occupation,Lawyer
+157,Occupation,Lawyer
+158,Occupation,Lawyer
+159,Occupation,Lawyer
+160,Occupation,Lawyer
+161,Occupation,Lawyer
+162,Occupation,Accountant
+163,Occupation,Accountant
+164,Occupation,Lawyer
+165,Occupation,Lawyer
+166,Occupation,Lawyer
+167,Occupation,Engineer
+168,Occupation,Lawyer
+169,Occupation,Lawyer
+170,Occupation,Lawyer
+171,Occupation,Lawyer
+172,Occupation,Lawyer
+173,Occupation,Lawyer
+174,Occupation,Lawyer
+175,Occupation,Lawyer
+176,Occupation,Lawyer
+177,Occupation,Lawyer
+178,Occupation,Salesperson
+179,Occupation,Lawyer
+180,Occupation,Lawyer
+181,Occupation,Lawyer
+182,Occupation,Lawyer
+183,Occupation,Lawyer
+184,Occupation,Lawyer
+185,Occupation,Teacher
+186,Occupation,Teacher
+187,Occupation,Teacher
+188,Occupation,Salesperson
+189,Occupation,Teacher
+190,Occupation,Salesperson
+191,Occupation,Teacher
+192,Occupation,Salesperson
+193,Occupation,Salesperson
+194,Occupation,Salesperson
+195,Occupation,Salesperson
+196,Occupation,Salesperson
+197,Occupation,Salesperson
+198,Occupation,Salesperson
+199,Occupation,Salesperson
+200,Occupation,Salesperson
+201,Occupation,Salesperson
+202,Occupation,Engineer
+203,Occupation,Engineer
+204,Occupation,Engineer
+205,Occupation,Engineer
+206,Occupation,Engineer
+207,Occupation,Engineer
+208,Occupation,Engineer
+209,Occupation,Engineer
+210,Occupation,Engineer
+211,Occupation,Engineer
+212,Occupation,Engineer
+213,Occupation,Engineer
+214,Occupation,Engineer
+215,Occupation,Engineer
+216,Occupation,Engineer
+217,Occupation,Engineer
+218,Occupation,Engineer
+219,Occupation,Engineer
+220,Occupation,Salesperson
+221,Occupation,Teacher
+222,Occupation,Salesperson
+223,Occupation,Salesperson
+224,Occupation,Salesperson
+225,Occupation,Teacher
+226,Occupation,Salesperson
+227,Occupation,Teacher
+228,Occupation,Salesperson
+229,Occupation,Teacher
+230,Occupation,Salesperson
+231,Occupation,Teacher
+232,Occupation,Salesperson
+233,Occupation,Teacher
+234,Occupation,Salesperson
+235,Occupation,Teacher
+236,Occupation,Salesperson
+237,Occupation,Salesperson
+238,Occupation,Teacher
+239,Occupation,Salesperson
+240,Occupation,Salesperson
+241,Occupation,Teacher
+242,Occupation,Salesperson
+243,Occupation,Salesperson
+244,Occupation,Teacher
+245,Occupation,Salesperson
+246,Occupation,Teacher
+247,Occupation,Salesperson
+248,Occupation,Engineer
+249,Occupation,Salesperson
+250,Occupation,Salesperson
+251,Occupation,Teacher
+252,Occupation,Teacher
+253,Occupation,Teacher
+254,Occupation,Teacher
+255,Occupation,Teacher
+256,Occupation,Teacher
+257,Occupation,Teacher
+258,Occupation,Teacher
+259,Occupation,Teacher
+260,Occupation,Teacher
+261,Occupation,Teacher
+262,Occupation,Teacher
+263,Occupation,Teacher
+264,Occupation,Manager
+265,Occupation,Doctor
+266,Occupation,Nurse
+267,Occupation,Doctor
+268,Occupation,Nurse
+269,Occupation,Nurse
+270,Occupation,Nurse
+271,Occupation,Nurse
+272,Occupation,Nurse
+273,Occupation,Nurse
+274,Occupation,Nurse
+275,Occupation,Nurse
+276,Occupation,Nurse
+277,Occupation,Doctor
+278,Occupation,Doctor
+279,Occupation,Nurse
+280,Occupation,Engineer
+281,Occupation,Nurse
+282,Occupation,Nurse
+283,Occupation,Nurse
+284,Occupation,Nurse
+285,Occupation,Nurse
+286,Occupation,Nurse
+287,Occupation,Nurse
+288,Occupation,Nurse
+289,Occupation,Nurse
+290,Occupation,Nurse
+291,Occupation,Nurse
+292,Occupation,Nurse
+293,Occupation,Nurse
+294,Occupation,Nurse
+295,Occupation,Nurse
+296,Occupation,Nurse
+297,Occupation,Nurse
+298,Occupation,Nurse
+299,Occupation,Engineer
+300,Occupation,Engineer
+301,Occupation,Engineer
+302,Occupation,Engineer
+303,Occupation,Nurse
+304,Occupation,Nurse
+305,Occupation,Nurse
+306,Occupation,Nurse
+307,Occupation,Accountant
+308,Occupation,Accountant
+309,Occupation,Accountant
+310,Occupation,Accountant
+311,Occupation,Accountant
+312,Occupation,Accountant
+313,Occupation,Engineer
+314,Occupation,Engineer
+315,Occupation,Engineer
+316,Occupation,Engineer
+317,Occupation,Engineer
+318,Occupation,Engineer
+319,Occupation,Engineer
+320,Occupation,Engineer
+321,Occupation,Engineer
+322,Occupation,Engineer
+323,Occupation,Engineer
+324,Occupation,Engineer
+325,Occupation,Engineer
+326,Occupation,Engineer
+327,Occupation,Engineer
+328,Occupation,Engineer
+329,Occupation,Engineer
+330,Occupation,Engineer
+331,Occupation,Engineer
+332,Occupation,Engineer
+333,Occupation,Engineer
+334,Occupation,Engineer
+335,Occupation,Engineer
+336,Occupation,Engineer
+337,Occupation,Engineer
+338,Occupation,Engineer
+339,Occupation,Engineer
+340,Occupation,Nurse
+341,Occupation,Nurse
+342,Occupation,Doctor
+343,Occupation,Doctor
+344,Occupation,Nurse
+345,Occupation,Nurse
+346,Occupation,Nurse
+347,Occupation,Nurse
+348,Occupation,Nurse
+349,Occupation,Nurse
+350,Occupation,Nurse
+351,Occupation,Nurse
+352,Occupation,Nurse
+353,Occupation,Nurse
+354,Occupation,Nurse
+355,Occupation,Nurse
+356,Occupation,Nurse
+357,Occupation,Nurse
+358,Occupation,Nurse
+359,Occupation,Nurse
+360,Occupation,Nurse
+361,Occupation,Nurse
+362,Occupation,Nurse
+363,Occupation,Nurse
+364,Occupation,Nurse
+365,Occupation,Nurse
+366,Occupation,Nurse
+367,Occupation,Nurse
+368,Occupation,Nurse
+369,Occupation,Nurse
+370,Occupation,Nurse
+371,Occupation,Nurse
+372,Occupation,Nurse
+373,Occupation,Nurse
+374,Occupation,Nurse
+1,Sleep Duration,6.1
+2,Sleep Duration,6.2
+3,Sleep Duration,6.2
+4,Sleep Duration,5.9
+5,Sleep Duration,5.9
+6,Sleep Duration,5.9
+7,Sleep Duration,6.3
+8,Sleep Duration,7.8
+9,Sleep Duration,7.8
+10,Sleep Duration,7.8
+11,Sleep Duration,6.1
+12,Sleep Duration,7.8
+13,Sleep Duration,6.1
+14,Sleep Duration,6.0
+15,Sleep Duration,6.0
+16,Sleep Duration,6.0
+17,Sleep Duration,6.5
+18,Sleep Duration,6.0
+19,Sleep Duration,6.5
+20,Sleep Duration,7.6
+21,Sleep Duration,7.7
+22,Sleep Duration,7.7
+23,Sleep Duration,7.7
+24,Sleep Duration,7.7
+25,Sleep Duration,7.8
+26,Sleep Duration,7.9
+27,Sleep Duration,7.8
+28,Sleep Duration,7.9
+29,Sleep Duration,7.9
+30,Sleep Duration,7.9
+31,Sleep Duration,6.4
+32,Sleep Duration,6.4
+33,Sleep Duration,7.9
+34,Sleep Duration,6.1
+35,Sleep Duration,7.7
+36,Sleep Duration,6.1
+37,Sleep Duration,6.1
+38,Sleep Duration,7.6
+39,Sleep Duration,7.6
+40,Sleep Duration,7.6
+41,Sleep Duration,7.7
+42,Sleep Duration,7.7
+43,Sleep Duration,7.7
+44,Sleep Duration,7.8
+45,Sleep Duration,7.7
+46,Sleep Duration,7.8
+47,Sleep Duration,7.7
+48,Sleep Duration,7.8
+49,Sleep Duration,7.7
+50,Sleep Duration,7.7
+51,Sleep Duration,7.5
+52,Sleep Duration,7.5
+53,Sleep Duration,6.0
+54,Sleep Duration,7.6
+55,Sleep Duration,6.0
+56,Sleep Duration,6.0
+57,Sleep Duration,7.7
+58,Sleep Duration,6.0
+59,Sleep Duration,6.0
+60,Sleep Duration,7.7
+61,Sleep Duration,6.0
+62,Sleep Duration,6.0
+63,Sleep Duration,6.2
+64,Sleep Duration,6.2
+65,Sleep Duration,6.2
+66,Sleep Duration,6.2
+67,Sleep Duration,7.2
+68,Sleep Duration,6.0
+69,Sleep Duration,6.2
+70,Sleep Duration,6.2
+71,Sleep Duration,6.1
+72,Sleep Duration,6.1
+73,Sleep Duration,6.1
+74,Sleep Duration,6.1
+75,Sleep Duration,6.0
+76,Sleep Duration,6.0
+77,Sleep Duration,6.0
+78,Sleep Duration,6.0
+79,Sleep Duration,6.0
+80,Sleep Duration,6.0
+81,Sleep Duration,5.8
+82,Sleep Duration,5.8
+83,Sleep Duration,6.7
+84,Sleep Duration,6.7
+85,Sleep Duration,7.5
+86,Sleep Duration,7.2
+87,Sleep Duration,7.2
+88,Sleep Duration,7.2
+89,Sleep Duration,7.3
+90,Sleep Duration,7.3
+91,Sleep Duration,7.3
+92,Sleep Duration,7.3
+93,Sleep Duration,7.5
+94,Sleep Duration,7.4
+95,Sleep Duration,7.2
+96,Sleep Duration,7.1
+97,Sleep Duration,7.2
+98,Sleep Duration,7.1
+99,Sleep Duration,7.1
+100,Sleep Duration,7.1
+101,Sleep Duration,7.2
+102,Sleep Duration,7.2
+103,Sleep Duration,7.2
+104,Sleep Duration,6.6
+105,Sleep Duration,7.2
+106,Sleep Duration,6.6
+107,Sleep Duration,6.1
+108,Sleep Duration,7.8
+109,Sleep Duration,7.8
+110,Sleep Duration,7.4
+111,Sleep Duration,7.2
+112,Sleep Duration,7.4
+113,Sleep Duration,7.2
+114,Sleep Duration,7.4
+115,Sleep Duration,7.2
+116,Sleep Duration,7.2
+117,Sleep Duration,7.2
+118,Sleep Duration,7.2
+119,Sleep Duration,7.2
+120,Sleep Duration,7.2
+121,Sleep Duration,7.2
+122,Sleep Duration,7.2
+123,Sleep Duration,7.2
+124,Sleep Duration,7.2
+125,Sleep Duration,7.2
+126,Sleep Duration,7.5
+127,Sleep Duration,7.3
+128,Sleep Duration,7.1
+129,Sleep Duration,7.3
+130,Sleep Duration,7.3
+131,Sleep Duration,7.1
+132,Sleep Duration,7.3
+133,Sleep Duration,7.3
+134,Sleep Duration,7.1
+135,Sleep Duration,7.3
+136,Sleep Duration,7.3
+137,Sleep Duration,7.1
+138,Sleep Duration,7.1
+139,Sleep Duration,7.1
+140,Sleep Duration,7.1
+141,Sleep Duration,7.1
+142,Sleep Duration,7.1
+143,Sleep Duration,7.1
+144,Sleep Duration,7.1
+145,Sleep Duration,7.1
+146,Sleep Duration,7.4
+147,Sleep Duration,7.2
+148,Sleep Duration,6.5
+149,Sleep Duration,6.9
+150,Sleep Duration,8.0
+151,Sleep Duration,8.0
+152,Sleep Duration,7.2
+153,Sleep Duration,7.2
+154,Sleep Duration,7.2
+155,Sleep Duration,7.2
+156,Sleep Duration,7.2
+157,Sleep Duration,7.2
+158,Sleep Duration,7.2
+159,Sleep Duration,7.2
+160,Sleep Duration,7.2
+161,Sleep Duration,7.2
+162,Sleep Duration,7.2
+163,Sleep Duration,7.2
+164,Sleep Duration,7.9
+165,Sleep Duration,7.9
+166,Sleep Duration,7.6
+167,Sleep Duration,7.3
+168,Sleep Duration,7.1
+169,Sleep Duration,7.1
+170,Sleep Duration,7.7
+171,Sleep Duration,7.7
+172,Sleep Duration,7.7
+173,Sleep Duration,7.7
+174,Sleep Duration,7.7
+175,Sleep Duration,7.6
+176,Sleep Duration,7.6
+177,Sleep Duration,7.6
+178,Sleep Duration,6.5
+179,Sleep Duration,7.8
+180,Sleep Duration,7.8
+181,Sleep Duration,7.8
+182,Sleep Duration,7.8
+183,Sleep Duration,7.8
+184,Sleep Duration,7.8
+185,Sleep Duration,6.8
+186,Sleep Duration,6.8
+187,Sleep Duration,6.7
+188,Sleep Duration,6.3
+189,Sleep Duration,6.7
+190,Sleep Duration,6.5
+191,Sleep Duration,6.7
+192,Sleep Duration,6.4
+193,Sleep Duration,6.5
+194,Sleep Duration,6.5
+195,Sleep Duration,6.5
+196,Sleep Duration,6.5
+197,Sleep Duration,6.5
+198,Sleep Duration,6.5
+199,Sleep Duration,6.5
+200,Sleep Duration,6.5
+201,Sleep Duration,6.5
+202,Sleep Duration,7.8
+203,Sleep Duration,7.8
+204,Sleep Duration,6.9
+205,Sleep Duration,7.6
+206,Sleep Duration,7.7
+207,Sleep Duration,7.7
+208,Sleep Duration,7.7
+209,Sleep Duration,7.7
+210,Sleep Duration,7.8
+211,Sleep Duration,7.7
+212,Sleep Duration,7.8
+213,Sleep Duration,7.8
+214,Sleep Duration,7.8
+215,Sleep Duration,7.8
+216,Sleep Duration,7.8
+217,Sleep Duration,7.8
+218,Sleep Duration,7.8
+219,Sleep Duration,7.8
+220,Sleep Duration,6.5
+221,Sleep Duration,6.6
+222,Sleep Duration,6.4
+223,Sleep Duration,6.3
+224,Sleep Duration,6.4
+225,Sleep Duration,6.6
+226,Sleep Duration,6.3
+227,Sleep Duration,6.6
+228,Sleep Duration,6.3
+229,Sleep Duration,6.6
+230,Sleep Duration,6.3
+231,Sleep Duration,6.6
+232,Sleep Duration,6.3
+233,Sleep Duration,6.6
+234,Sleep Duration,6.3
+235,Sleep Duration,6.6
+236,Sleep Duration,6.3
+237,Sleep Duration,6.4
+238,Sleep Duration,6.5
+239,Sleep Duration,6.3
+240,Sleep Duration,6.4
+241,Sleep Duration,6.5
+242,Sleep Duration,6.3
+243,Sleep Duration,6.4
+244,Sleep Duration,6.5
+245,Sleep Duration,6.3
+246,Sleep Duration,6.5
+247,Sleep Duration,6.3
+248,Sleep Duration,6.8
+249,Sleep Duration,6.4
+250,Sleep Duration,6.5
+251,Sleep Duration,6.8
+252,Sleep Duration,6.8
+253,Sleep Duration,6.5
+254,Sleep Duration,6.5
+255,Sleep Duration,6.5
+256,Sleep Duration,6.5
+257,Sleep Duration,6.6
+258,Sleep Duration,6.6
+259,Sleep Duration,6.6
+260,Sleep Duration,6.6
+261,Sleep Duration,6.6
+262,Sleep Duration,6.6
+263,Sleep Duration,6.6
+264,Sleep Duration,6.9
+265,Sleep Duration,7.3
+266,Sleep Duration,5.9
+267,Sleep Duration,7.3
+268,Sleep Duration,6.2
+269,Sleep Duration,6.0
+270,Sleep Duration,6.1
+271,Sleep Duration,6.1
+272,Sleep Duration,6.1
+273,Sleep Duration,6.1
+274,Sleep Duration,6.2
+275,Sleep Duration,6.2
+276,Sleep Duration,6.2
+277,Sleep Duration,8.1
+278,Sleep Duration,8.1
+279,Sleep Duration,6.1
+280,Sleep Duration,8.3
+281,Sleep Duration,6.0
+282,Sleep Duration,6.1
+283,Sleep Duration,6.0
+284,Sleep Duration,6.0
+285,Sleep Duration,6.0
+286,Sleep Duration,6.0
+287,Sleep Duration,6.0
+288,Sleep Duration,6.0
+289,Sleep Duration,6.0
+290,Sleep Duration,6.1
+291,Sleep Duration,6.0
+292,Sleep Duration,6.1
+293,Sleep Duration,6.1
+294,Sleep Duration,6.0
+295,Sleep Duration,6.1
+296,Sleep Duration,6.0
+297,Sleep Duration,6.1
+298,Sleep Duration,6.1
+299,Sleep Duration,8.5
+300,Sleep Duration,8.5
+301,Sleep Duration,8.5
+302,Sleep Duration,8.5
+303,Sleep Duration,7.1
+304,Sleep Duration,6.0
+305,Sleep Duration,6.1
+306,Sleep Duration,6.1
+307,Sleep Duration,6.5
+308,Sleep Duration,6.5
+309,Sleep Duration,6.6
+310,Sleep Duration,6.6
+311,Sleep Duration,6.6
+312,Sleep Duration,6.6
+313,Sleep Duration,8.4
+314,Sleep Duration,8.4
+315,Sleep Duration,8.4
+316,Sleep Duration,8.3
+317,Sleep Duration,8.5
+318,Sleep Duration,8.5
+319,Sleep Duration,8.4
+320,Sleep Duration,8.4
+321,Sleep Duration,8.5
+322,Sleep Duration,8.4
+323,Sleep Duration,8.4
+324,Sleep Duration,8.5
+325,Sleep Duration,8.3
+326,Sleep Duration,8.5
+327,Sleep Duration,8.3
+328,Sleep Duration,8.5
+329,Sleep Duration,8.3
+330,Sleep Duration,8.5
+331,Sleep Duration,8.5
+332,Sleep Duration,8.4
+333,Sleep Duration,8.4
+334,Sleep Duration,8.4
+335,Sleep Duration,8.4
+336,Sleep Duration,8.4
+337,Sleep Duration,8.4
+338,Sleep Duration,8.4
+339,Sleep Duration,8.5
+340,Sleep Duration,8.1
+341,Sleep Duration,8.1
+342,Sleep Duration,8.2
+343,Sleep Duration,8.2
+344,Sleep Duration,8.1
+345,Sleep Duration,8.2
+346,Sleep Duration,8.2
+347,Sleep Duration,8.2
+348,Sleep Duration,8.2
+349,Sleep Duration,8.2
+350,Sleep Duration,8.1
+351,Sleep Duration,8.1
+352,Sleep Duration,8.1
+353,Sleep Duration,8.0
+354,Sleep Duration,8.0
+355,Sleep Duration,8.0
+356,Sleep Duration,8.0
+357,Sleep Duration,8.0
+358,Sleep Duration,8.0
+359,Sleep Duration,8.0
+360,Sleep Duration,8.1
+361,Sleep Duration,8.2
+362,Sleep Duration,8.2
+363,Sleep Duration,8.2
+364,Sleep Duration,8.2
+365,Sleep Duration,8.0
+366,Sleep Duration,8.0
+367,Sleep Duration,8.1
+368,Sleep Duration,8.0
+369,Sleep Duration,8.1
+370,Sleep Duration,8.1
+371,Sleep Duration,8.0
+372,Sleep Duration,8.1
+373,Sleep Duration,8.1
+374,Sleep Duration,8.1
+1,Quality of Sleep,6
+2,Quality of Sleep,6
+3,Quality of Sleep,6
+4,Quality of Sleep,4
+5,Quality of Sleep,4
+6,Quality of Sleep,4
+7,Quality of Sleep,6
+8,Quality of Sleep,7
+9,Quality of Sleep,7
+10,Quality of Sleep,7
+11,Quality of Sleep,6
+12,Quality of Sleep,7
+13,Quality of Sleep,6
+14,Quality of Sleep,6
+15,Quality of Sleep,6
+16,Quality of Sleep,6
+17,Quality of Sleep,5
+18,Quality of Sleep,6
+19,Quality of Sleep,5
+20,Quality of Sleep,7
+21,Quality of Sleep,7
+22,Quality of Sleep,7
+23,Quality of Sleep,7
+24,Quality of Sleep,7
+25,Quality of Sleep,7
+26,Quality of Sleep,7
+27,Quality of Sleep,7
+28,Quality of Sleep,7
+29,Quality of Sleep,7
+30,Quality of Sleep,7
+31,Quality of Sleep,5
+32,Quality of Sleep,5
+33,Quality of Sleep,8
+34,Quality of Sleep,6
+35,Quality of Sleep,7
+36,Quality of Sleep,6
+37,Quality of Sleep,6
+38,Quality of Sleep,7
+39,Quality of Sleep,7
+40,Quality of Sleep,7
+41,Quality of Sleep,7
+42,Quality of Sleep,7
+43,Quality of Sleep,7
+44,Quality of Sleep,7
+45,Quality of Sleep,7
+46,Quality of Sleep,7
+47,Quality of Sleep,7
+48,Quality of Sleep,7
+49,Quality of Sleep,7
+50,Quality of Sleep,7
+51,Quality of Sleep,8
+52,Quality of Sleep,8
+53,Quality of Sleep,6
+54,Quality of Sleep,7
+55,Quality of Sleep,6
+56,Quality of Sleep,6
+57,Quality of Sleep,7
+58,Quality of Sleep,6
+59,Quality of Sleep,6
+60,Quality of Sleep,7
+61,Quality of Sleep,6
+62,Quality of Sleep,6
+63,Quality of Sleep,6
+64,Quality of Sleep,6
+65,Quality of Sleep,6
+66,Quality of Sleep,6
+67,Quality of Sleep,8
+68,Quality of Sleep,6
+69,Quality of Sleep,6
+70,Quality of Sleep,6
+71,Quality of Sleep,6
+72,Quality of Sleep,6
+73,Quality of Sleep,6
+74,Quality of Sleep,6
+75,Quality of Sleep,6
+76,Quality of Sleep,6
+77,Quality of Sleep,6
+78,Quality of Sleep,6
+79,Quality of Sleep,6
+80,Quality of Sleep,6
+81,Quality of Sleep,4
+82,Quality of Sleep,4
+83,Quality of Sleep,7
+84,Quality of Sleep,7
+85,Quality of Sleep,8
+86,Quality of Sleep,8
+87,Quality of Sleep,8
+88,Quality of Sleep,8
+89,Quality of Sleep,8
+90,Quality of Sleep,8
+91,Quality of Sleep,8
+92,Quality of Sleep,8
+93,Quality of Sleep,8
+94,Quality of Sleep,7
+95,Quality of Sleep,8
+96,Quality of Sleep,8
+97,Quality of Sleep,8
+98,Quality of Sleep,8
+99,Quality of Sleep,8
+100,Quality of Sleep,8
+101,Quality of Sleep,8
+102,Quality of Sleep,8
+103,Quality of Sleep,8
+104,Quality of Sleep,5
+105,Quality of Sleep,8
+106,Quality of Sleep,5
+107,Quality of Sleep,6
+108,Quality of Sleep,8
+109,Quality of Sleep,8
+110,Quality of Sleep,8
+111,Quality of Sleep,8
+112,Quality of Sleep,8
+113,Quality of Sleep,8
+114,Quality of Sleep,8
+115,Quality of Sleep,8
+116,Quality of Sleep,8
+117,Quality of Sleep,8
+118,Quality of Sleep,8
+119,Quality of Sleep,8
+120,Quality of Sleep,8
+121,Quality of Sleep,8
+122,Quality of Sleep,8
+123,Quality of Sleep,8
+124,Quality of Sleep,8
+125,Quality of Sleep,8
+126,Quality of Sleep,8
+127,Quality of Sleep,8
+128,Quality of Sleep,8
+129,Quality of Sleep,8
+130,Quality of Sleep,8
+131,Quality of Sleep,8
+132,Quality of Sleep,8
+133,Quality of Sleep,8
+134,Quality of Sleep,8
+135,Quality of Sleep,8
+136,Quality of Sleep,8
+137,Quality of Sleep,8
+138,Quality of Sleep,8
+139,Quality of Sleep,8
+140,Quality of Sleep,8
+141,Quality of Sleep,8
+142,Quality of Sleep,8
+143,Quality of Sleep,8
+144,Quality of Sleep,8
+145,Quality of Sleep,8
+146,Quality of Sleep,7
+147,Quality of Sleep,8
+148,Quality of Sleep,5
+149,Quality of Sleep,7
+150,Quality of Sleep,9
+151,Quality of Sleep,9
+152,Quality of Sleep,8
+153,Quality of Sleep,8
+154,Quality of Sleep,8
+155,Quality of Sleep,8
+156,Quality of Sleep,8
+157,Quality of Sleep,8
+158,Quality of Sleep,8
+159,Quality of Sleep,8
+160,Quality of Sleep,8
+161,Quality of Sleep,8
+162,Quality of Sleep,8
+163,Quality of Sleep,8
+164,Quality of Sleep,8
+165,Quality of Sleep,8
+166,Quality of Sleep,8
+167,Quality of Sleep,8
+168,Quality of Sleep,7
+169,Quality of Sleep,7
+170,Quality of Sleep,8
+171,Quality of Sleep,8
+172,Quality of Sleep,8
+173,Quality of Sleep,8
+174,Quality of Sleep,8
+175,Quality of Sleep,8
+176,Quality of Sleep,8
+177,Quality of Sleep,8
+178,Quality of Sleep,6
+179,Quality of Sleep,8
+180,Quality of Sleep,8
+181,Quality of Sleep,8
+182,Quality of Sleep,8
+183,Quality of Sleep,8
+184,Quality of Sleep,8
+185,Quality of Sleep,6
+186,Quality of Sleep,6
+187,Quality of Sleep,7
+188,Quality of Sleep,6
+189,Quality of Sleep,7
+190,Quality of Sleep,6
+191,Quality of Sleep,7
+192,Quality of Sleep,6
+193,Quality of Sleep,6
+194,Quality of Sleep,6
+195,Quality of Sleep,6
+196,Quality of Sleep,6
+197,Quality of Sleep,6
+198,Quality of Sleep,6
+199,Quality of Sleep,6
+200,Quality of Sleep,6
+201,Quality of Sleep,6
+202,Quality of Sleep,8
+203,Quality of Sleep,8
+204,Quality of Sleep,6
+205,Quality of Sleep,8
+206,Quality of Sleep,8
+207,Quality of Sleep,8
+208,Quality of Sleep,8
+209,Quality of Sleep,8
+210,Quality of Sleep,8
+211,Quality of Sleep,8
+212,Quality of Sleep,8
+213,Quality of Sleep,8
+214,Quality of Sleep,8
+215,Quality of Sleep,8
+216,Quality of Sleep,8
+217,Quality of Sleep,8
+218,Quality of Sleep,8
+219,Quality of Sleep,8
+220,Quality of Sleep,6
+221,Quality of Sleep,7
+222,Quality of Sleep,6
+223,Quality of Sleep,6
+224,Quality of Sleep,6
+225,Quality of Sleep,7
+226,Quality of Sleep,6
+227,Quality of Sleep,7
+228,Quality of Sleep,6
+229,Quality of Sleep,7
+230,Quality of Sleep,6
+231,Quality of Sleep,7
+232,Quality of Sleep,6
+233,Quality of Sleep,7
+234,Quality of Sleep,6
+235,Quality of Sleep,7
+236,Quality of Sleep,6
+237,Quality of Sleep,6
+238,Quality of Sleep,7
+239,Quality of Sleep,6
+240,Quality of Sleep,6
+241,Quality of Sleep,7
+242,Quality of Sleep,6
+243,Quality of Sleep,6
+244,Quality of Sleep,7
+245,Quality of Sleep,6
+246,Quality of Sleep,7
+247,Quality of Sleep,6
+248,Quality of Sleep,7
+249,Quality of Sleep,6
+250,Quality of Sleep,6
+251,Quality of Sleep,7
+252,Quality of Sleep,7
+253,Quality of Sleep,7
+254,Quality of Sleep,7
+255,Quality of Sleep,7
+256,Quality of Sleep,7
+257,Quality of Sleep,7
+258,Quality of Sleep,7
+259,Quality of Sleep,7
+260,Quality of Sleep,7
+261,Quality of Sleep,7
+262,Quality of Sleep,7
+263,Quality of Sleep,7
+264,Quality of Sleep,7
+265,Quality of Sleep,7
+266,Quality of Sleep,6
+267,Quality of Sleep,7
+268,Quality of Sleep,6
+269,Quality of Sleep,6
+270,Quality of Sleep,6
+271,Quality of Sleep,6
+272,Quality of Sleep,6
+273,Quality of Sleep,6
+274,Quality of Sleep,6
+275,Quality of Sleep,6
+276,Quality of Sleep,6
+277,Quality of Sleep,9
+278,Quality of Sleep,9
+279,Quality of Sleep,6
+280,Quality of Sleep,9
+281,Quality of Sleep,6
+282,Quality of Sleep,6
+283,Quality of Sleep,6
+284,Quality of Sleep,6
+285,Quality of Sleep,6
+286,Quality of Sleep,6
+287,Quality of Sleep,6
+288,Quality of Sleep,6
+289,Quality of Sleep,6
+290,Quality of Sleep,6
+291,Quality of Sleep,6
+292,Quality of Sleep,6
+293,Quality of Sleep,6
+294,Quality of Sleep,6
+295,Quality of Sleep,6
+296,Quality of Sleep,6
+297,Quality of Sleep,6
+298,Quality of Sleep,6
+299,Quality of Sleep,9
+300,Quality of Sleep,9
+301,Quality of Sleep,9
+302,Quality of Sleep,9
+303,Quality of Sleep,7
+304,Quality of Sleep,6
+305,Quality of Sleep,6
+306,Quality of Sleep,6
+307,Quality of Sleep,7
+308,Quality of Sleep,7
+309,Quality of Sleep,7
+310,Quality of Sleep,7
+311,Quality of Sleep,7
+312,Quality of Sleep,7
+313,Quality of Sleep,9
+314,Quality of Sleep,9
+315,Quality of Sleep,9
+316,Quality of Sleep,9
+317,Quality of Sleep,9
+318,Quality of Sleep,9
+319,Quality of Sleep,9
+320,Quality of Sleep,9
+321,Quality of Sleep,9
+322,Quality of Sleep,9
+323,Quality of Sleep,9
+324,Quality of Sleep,9
+325,Quality of Sleep,9
+326,Quality of Sleep,9
+327,Quality of Sleep,9
+328,Quality of Sleep,9
+329,Quality of Sleep,9
+330,Quality of Sleep,9
+331,Quality of Sleep,9
+332,Quality of Sleep,9
+333,Quality of Sleep,9
+334,Quality of Sleep,9
+335,Quality of Sleep,9
+336,Quality of Sleep,9
+337,Quality of Sleep,9
+338,Quality of Sleep,9
+339,Quality of Sleep,9
+340,Quality of Sleep,9
+341,Quality of Sleep,9
+342,Quality of Sleep,9
+343,Quality of Sleep,9
+344,Quality of Sleep,9
+345,Quality of Sleep,9
+346,Quality of Sleep,9
+347,Quality of Sleep,9
+348,Quality of Sleep,9
+349,Quality of Sleep,9
+350,Quality of Sleep,9
+351,Quality of Sleep,9
+352,Quality of Sleep,9
+353,Quality of Sleep,9
+354,Quality of Sleep,9
+355,Quality of Sleep,9
+356,Quality of Sleep,9
+357,Quality of Sleep,9
+358,Quality of Sleep,9
+359,Quality of Sleep,9
+360,Quality of Sleep,9
+361,Quality of Sleep,9
+362,Quality of Sleep,9
+363,Quality of Sleep,9
+364,Quality of Sleep,9
+365,Quality of Sleep,9
+366,Quality of Sleep,9
+367,Quality of Sleep,9
+368,Quality of Sleep,9
+369,Quality of Sleep,9
+370,Quality of Sleep,9
+371,Quality of Sleep,9
+372,Quality of Sleep,9
+373,Quality of Sleep,9
+374,Quality of Sleep,9
+1,Physical Activity Level,42
+2,Physical Activity Level,60
+3,Physical Activity Level,60
+4,Physical Activity Level,30
+5,Physical Activity Level,30
+6,Physical Activity Level,30
+7,Physical Activity Level,40
+8,Physical Activity Level,75
+9,Physical Activity Level,75
+10,Physical Activity Level,75
+11,Physical Activity Level,30
+12,Physical Activity Level,75
+13,Physical Activity Level,30
+14,Physical Activity Level,30
+15,Physical Activity Level,30
+16,Physical Activity Level,30
+17,Physical Activity Level,40
+18,Physical Activity Level,30
+19,Physical Activity Level,40
+20,Physical Activity Level,75
+21,Physical Activity Level,75
+22,Physical Activity Level,75
+23,Physical Activity Level,75
+24,Physical Activity Level,75
+25,Physical Activity Level,75
+26,Physical Activity Level,75
+27,Physical Activity Level,75
+28,Physical Activity Level,75
+29,Physical Activity Level,75
+30,Physical Activity Level,75
+31,Physical Activity Level,35
+32,Physical Activity Level,35
+33,Physical Activity Level,75
+34,Physical Activity Level,30
+35,Physical Activity Level,75
+36,Physical Activity Level,30
+37,Physical Activity Level,30
+38,Physical Activity Level,75
+39,Physical Activity Level,75
+40,Physical Activity Level,75
+41,Physical Activity Level,75
+42,Physical Activity Level,75
+43,Physical Activity Level,75
+44,Physical Activity Level,75
+45,Physical Activity Level,75
+46,Physical Activity Level,75
+47,Physical Activity Level,75
+48,Physical Activity Level,75
+49,Physical Activity Level,75
+50,Physical Activity Level,75
+51,Physical Activity Level,45
+52,Physical Activity Level,45
+53,Physical Activity Level,30
+54,Physical Activity Level,75
+55,Physical Activity Level,30
+56,Physical Activity Level,30
+57,Physical Activity Level,75
+58,Physical Activity Level,30
+59,Physical Activity Level,30
+60,Physical Activity Level,75
+61,Physical Activity Level,30
+62,Physical Activity Level,30
+63,Physical Activity Level,30
+64,Physical Activity Level,30
+65,Physical Activity Level,30
+66,Physical Activity Level,30
+67,Physical Activity Level,50
+68,Physical Activity Level,30
+69,Physical Activity Level,50
+70,Physical Activity Level,50
+71,Physical Activity Level,30
+72,Physical Activity Level,30
+73,Physical Activity Level,30
+74,Physical Activity Level,30
+75,Physical Activity Level,30
+76,Physical Activity Level,30
+77,Physical Activity Level,30
+78,Physical Activity Level,30
+79,Physical Activity Level,30
+80,Physical Activity Level,30
+81,Physical Activity Level,32
+82,Physical Activity Level,32
+83,Physical Activity Level,40
+84,Physical Activity Level,40
+85,Physical Activity Level,60
+86,Physical Activity Level,60
+87,Physical Activity Level,60
+88,Physical Activity Level,60
+89,Physical Activity Level,60
+90,Physical Activity Level,60
+91,Physical Activity Level,60
+92,Physical Activity Level,60
+93,Physical Activity Level,60
+94,Physical Activity Level,60
+95,Physical Activity Level,60
+96,Physical Activity Level,60
+97,Physical Activity Level,60
+98,Physical Activity Level,60
+99,Physical Activity Level,60
+100,Physical Activity Level,60
+101,Physical Activity Level,60
+102,Physical Activity Level,60
+103,Physical Activity Level,60
+104,Physical Activity Level,35
+105,Physical Activity Level,60
+106,Physical Activity Level,35
+107,Physical Activity Level,42
+108,Physical Activity Level,70
+109,Physical Activity Level,70
+110,Physical Activity Level,60
+111,Physical Activity Level,60
+112,Physical Activity Level,60
+113,Physical Activity Level,60
+114,Physical Activity Level,60
+115,Physical Activity Level,60
+116,Physical Activity Level,60
+117,Physical Activity Level,60
+118,Physical Activity Level,60
+119,Physical Activity Level,60
+120,Physical Activity Level,60
+121,Physical Activity Level,60
+122,Physical Activity Level,60
+123,Physical Activity Level,60
+124,Physical Activity Level,60
+125,Physical Activity Level,60
+126,Physical Activity Level,60
+127,Physical Activity Level,60
+128,Physical Activity Level,60
+129,Physical Activity Level,60
+130,Physical Activity Level,60
+131,Physical Activity Level,60
+132,Physical Activity Level,60
+133,Physical Activity Level,60
+134,Physical Activity Level,60
+135,Physical Activity Level,60
+136,Physical Activity Level,60
+137,Physical Activity Level,60
+138,Physical Activity Level,60
+139,Physical Activity Level,60
+140,Physical Activity Level,60
+141,Physical Activity Level,60
+142,Physical Activity Level,60
+143,Physical Activity Level,60
+144,Physical Activity Level,60
+145,Physical Activity Level,60
+146,Physical Activity Level,60
+147,Physical Activity Level,60
+148,Physical Activity Level,40
+149,Physical Activity Level,50
+150,Physical Activity Level,80
+151,Physical Activity Level,80
+152,Physical Activity Level,60
+153,Physical Activity Level,60
+154,Physical Activity Level,60
+155,Physical Activity Level,60
+156,Physical Activity Level,60
+157,Physical Activity Level,60
+158,Physical Activity Level,60
+159,Physical Activity Level,60
+160,Physical Activity Level,60
+161,Physical Activity Level,60
+162,Physical Activity Level,55
+163,Physical Activity Level,55
+164,Physical Activity Level,90
+165,Physical Activity Level,90
+166,Physical Activity Level,90
+167,Physical Activity Level,70
+168,Physical Activity Level,55
+169,Physical Activity Level,55
+170,Physical Activity Level,90
+171,Physical Activity Level,90
+172,Physical Activity Level,90
+173,Physical Activity Level,90
+174,Physical Activity Level,90
+175,Physical Activity Level,90
+176,Physical Activity Level,90
+177,Physical Activity Level,90
+178,Physical Activity Level,45
+179,Physical Activity Level,90
+180,Physical Activity Level,90
+181,Physical Activity Level,90
+182,Physical Activity Level,90
+183,Physical Activity Level,90
+184,Physical Activity Level,90
+185,Physical Activity Level,45
+186,Physical Activity Level,45
+187,Physical Activity Level,45
+188,Physical Activity Level,45
+189,Physical Activity Level,45
+190,Physical Activity Level,45
+191,Physical Activity Level,45
+192,Physical Activity Level,45
+193,Physical Activity Level,45
+194,Physical Activity Level,45
+195,Physical Activity Level,45
+196,Physical Activity Level,45
+197,Physical Activity Level,45
+198,Physical Activity Level,45
+199,Physical Activity Level,45
+200,Physical Activity Level,45
+201,Physical Activity Level,45
+202,Physical Activity Level,90
+203,Physical Activity Level,90
+204,Physical Activity Level,47
+205,Physical Activity Level,75
+206,Physical Activity Level,90
+207,Physical Activity Level,90
+208,Physical Activity Level,90
+209,Physical Activity Level,90
+210,Physical Activity Level,90
+211,Physical Activity Level,90
+212,Physical Activity Level,90
+213,Physical Activity Level,90
+214,Physical Activity Level,90
+215,Physical Activity Level,90
+216,Physical Activity Level,90
+217,Physical Activity Level,90
+218,Physical Activity Level,90
+219,Physical Activity Level,90
+220,Physical Activity Level,45
+221,Physical Activity Level,45
+222,Physical Activity Level,45
+223,Physical Activity Level,45
+224,Physical Activity Level,45
+225,Physical Activity Level,45
+226,Physical Activity Level,45
+227,Physical Activity Level,45
+228,Physical Activity Level,45
+229,Physical Activity Level,45
+230,Physical Activity Level,45
+231,Physical Activity Level,45
+232,Physical Activity Level,45
+233,Physical Activity Level,45
+234,Physical Activity Level,45
+235,Physical Activity Level,45
+236,Physical Activity Level,45
+237,Physical Activity Level,45
+238,Physical Activity Level,45
+239,Physical Activity Level,45
+240,Physical Activity Level,45
+241,Physical Activity Level,45
+242,Physical Activity Level,45
+243,Physical Activity Level,45
+244,Physical Activity Level,45
+245,Physical Activity Level,45
+246,Physical Activity Level,45
+247,Physical Activity Level,45
+248,Physical Activity Level,45
+249,Physical Activity Level,45
+250,Physical Activity Level,45
+251,Physical Activity Level,30
+252,Physical Activity Level,30
+253,Physical Activity Level,45
+254,Physical Activity Level,45
+255,Physical Activity Level,45
+256,Physical Activity Level,45
+257,Physical Activity Level,45
+258,Physical Activity Level,45
+259,Physical Activity Level,45
+260,Physical Activity Level,45
+261,Physical Activity Level,45
+262,Physical Activity Level,45
+263,Physical Activity Level,45
+264,Physical Activity Level,55
+265,Physical Activity Level,65
+266,Physical Activity Level,90
+267,Physical Activity Level,65
+268,Physical Activity Level,90
+269,Physical Activity Level,90
+270,Physical Activity Level,90
+271,Physical Activity Level,90
+272,Physical Activity Level,90
+273,Physical Activity Level,90
+274,Physical Activity Level,90
+275,Physical Activity Level,90
+276,Physical Activity Level,90
+277,Physical Activity Level,85
+278,Physical Activity Level,85
+279,Physical Activity Level,90
+280,Physical Activity Level,30
+281,Physical Activity Level,90
+282,Physical Activity Level,90
+283,Physical Activity Level,90
+284,Physical Activity Level,90
+285,Physical Activity Level,90
+286,Physical Activity Level,90
+287,Physical Activity Level,90
+288,Physical Activity Level,90
+289,Physical Activity Level,90
+290,Physical Activity Level,90
+291,Physical Activity Level,90
+292,Physical Activity Level,90
+293,Physical Activity Level,90
+294,Physical Activity Level,90
+295,Physical Activity Level,90
+296,Physical Activity Level,90
+297,Physical Activity Level,90
+298,Physical Activity Level,90
+299,Physical Activity Level,30
+300,Physical Activity Level,30
+301,Physical Activity Level,30
+302,Physical Activity Level,30
+303,Physical Activity Level,55
+304,Physical Activity Level,90
+305,Physical Activity Level,90
+306,Physical Activity Level,90
+307,Physical Activity Level,45
+308,Physical Activity Level,45
+309,Physical Activity Level,45
+310,Physical Activity Level,45
+311,Physical Activity Level,45
+312,Physical Activity Level,45
+313,Physical Activity Level,30
+314,Physical Activity Level,30
+315,Physical Activity Level,30
+316,Physical Activity Level,30
+317,Physical Activity Level,30
+318,Physical Activity Level,30
+319,Physical Activity Level,30
+320,Physical Activity Level,30
+321,Physical Activity Level,30
+322,Physical Activity Level,30
+323,Physical Activity Level,30
+324,Physical Activity Level,30
+325,Physical Activity Level,30
+326,Physical Activity Level,30
+327,Physical Activity Level,30
+328,Physical Activity Level,30
+329,Physical Activity Level,30
+330,Physical Activity Level,30
+331,Physical Activity Level,30
+332,Physical Activity Level,30
+333,Physical Activity Level,30
+334,Physical Activity Level,30
+335,Physical Activity Level,30
+336,Physical Activity Level,30
+337,Physical Activity Level,30
+338,Physical Activity Level,30
+339,Physical Activity Level,30
+340,Physical Activity Level,75
+341,Physical Activity Level,75
+342,Physical Activity Level,90
+343,Physical Activity Level,90
+344,Physical Activity Level,75
+345,Physical Activity Level,75
+346,Physical Activity Level,75
+347,Physical Activity Level,75
+348,Physical Activity Level,75
+349,Physical Activity Level,75
+350,Physical Activity Level,75
+351,Physical Activity Level,75
+352,Physical Activity Level,75
+353,Physical Activity Level,75
+354,Physical Activity Level,75
+355,Physical Activity Level,75
+356,Physical Activity Level,75
+357,Physical Activity Level,75
+358,Physical Activity Level,75
+359,Physical Activity Level,75
+360,Physical Activity Level,75
+361,Physical Activity Level,75
+362,Physical Activity Level,75
+363,Physical Activity Level,75
+364,Physical Activity Level,75
+365,Physical Activity Level,75
+366,Physical Activity Level,75
+367,Physical Activity Level,75
+368,Physical Activity Level,75
+369,Physical Activity Level,75
+370,Physical Activity Level,75
+371,Physical Activity Level,75
+372,Physical Activity Level,75
+373,Physical Activity Level,75
+374,Physical Activity Level,75
+1,Stress Level,6
+2,Stress Level,8
+3,Stress Level,8
+4,Stress Level,8
+5,Stress Level,8
+6,Stress Level,8
+7,Stress Level,7
+8,Stress Level,6
+9,Stress Level,6
+10,Stress Level,6
+11,Stress Level,8
+12,Stress Level,6
+13,Stress Level,8
+14,Stress Level,8
+15,Stress Level,8
+16,Stress Level,8
+17,Stress Level,7
+18,Stress Level,8
+19,Stress Level,7
+20,Stress Level,6
+21,Stress Level,6
+22,Stress Level,6
+23,Stress Level,6
+24,Stress Level,6
+25,Stress Level,6
+26,Stress Level,6
+27,Stress Level,6
+28,Stress Level,6
+29,Stress Level,6
+30,Stress Level,6
+31,Stress Level,7
+32,Stress Level,7
+33,Stress Level,4
+34,Stress Level,8
+35,Stress Level,6
+36,Stress Level,8
+37,Stress Level,8
+38,Stress Level,6
+39,Stress Level,6
+40,Stress Level,6
+41,Stress Level,6
+42,Stress Level,6
+43,Stress Level,6
+44,Stress Level,6
+45,Stress Level,6
+46,Stress Level,6
+47,Stress Level,6
+48,Stress Level,6
+49,Stress Level,6
+50,Stress Level,6
+51,Stress Level,3
+52,Stress Level,3
+53,Stress Level,8
+54,Stress Level,6
+55,Stress Level,8
+56,Stress Level,8
+57,Stress Level,6
+58,Stress Level,8
+59,Stress Level,8
+60,Stress Level,6
+61,Stress Level,8
+62,Stress Level,8
+63,Stress Level,8
+64,Stress Level,8
+65,Stress Level,8
+66,Stress Level,8
+67,Stress Level,6
+68,Stress Level,8
+69,Stress Level,6
+70,Stress Level,6
+71,Stress Level,8
+72,Stress Level,8
+73,Stress Level,8
+74,Stress Level,8
+75,Stress Level,8
+76,Stress Level,8
+77,Stress Level,8
+78,Stress Level,8
+79,Stress Level,8
+80,Stress Level,8
+81,Stress Level,8
+82,Stress Level,8
+83,Stress Level,5
+84,Stress Level,5
+85,Stress Level,5
+86,Stress Level,4
+87,Stress Level,4
+88,Stress Level,4
+89,Stress Level,4
+90,Stress Level,4
+91,Stress Level,4
+92,Stress Level,4
+93,Stress Level,5
+94,Stress Level,5
+95,Stress Level,4
+96,Stress Level,4
+97,Stress Level,4
+98,Stress Level,4
+99,Stress Level,4
+100,Stress Level,4
+101,Stress Level,4
+102,Stress Level,4
+103,Stress Level,4
+104,Stress Level,7
+105,Stress Level,4
+106,Stress Level,7
+107,Stress Level,6
+108,Stress Level,4
+109,Stress Level,4
+110,Stress Level,5
+111,Stress Level,4
+112,Stress Level,5
+113,Stress Level,4
+114,Stress Level,5
+115,Stress Level,4
+116,Stress Level,4
+117,Stress Level,4
+118,Stress Level,4
+119,Stress Level,4
+120,Stress Level,4
+121,Stress Level,4
+122,Stress Level,4
+123,Stress Level,4
+124,Stress Level,4
+125,Stress Level,4
+126,Stress Level,4
+127,Stress Level,5
+128,Stress Level,4
+129,Stress Level,5
+130,Stress Level,5
+131,Stress Level,4
+132,Stress Level,5
+133,Stress Level,5
+134,Stress Level,4
+135,Stress Level,5
+136,Stress Level,5
+137,Stress Level,4
+138,Stress Level,5
+139,Stress Level,4
+140,Stress Level,5
+141,Stress Level,4
+142,Stress Level,5
+143,Stress Level,4
+144,Stress Level,4
+145,Stress Level,5
+146,Stress Level,5
+147,Stress Level,5
+148,Stress Level,7
+149,Stress Level,6
+150,Stress Level,3
+151,Stress Level,3
+152,Stress Level,5
+153,Stress Level,5
+154,Stress Level,5
+155,Stress Level,5
+156,Stress Level,5
+157,Stress Level,5
+158,Stress Level,5
+159,Stress Level,5
+160,Stress Level,5
+161,Stress Level,5
+162,Stress Level,6
+163,Stress Level,6
+164,Stress Level,5
+165,Stress Level,5
+166,Stress Level,5
+167,Stress Level,6
+168,Stress Level,6
+169,Stress Level,6
+170,Stress Level,5
+171,Stress Level,5
+172,Stress Level,5
+173,Stress Level,5
+174,Stress Level,5
+175,Stress Level,5
+176,Stress Level,5
+177,Stress Level,5
+178,Stress Level,7
+179,Stress Level,5
+180,Stress Level,5
+181,Stress Level,5
+182,Stress Level,5
+183,Stress Level,5
+184,Stress Level,5
+185,Stress Level,7
+186,Stress Level,7
+187,Stress Level,4
+188,Stress Level,7
+189,Stress Level,4
+190,Stress Level,7
+191,Stress Level,4
+192,Stress Level,7
+193,Stress Level,7
+194,Stress Level,7
+195,Stress Level,7
+196,Stress Level,7
+197,Stress Level,7
+198,Stress Level,7
+199,Stress Level,7
+200,Stress Level,7
+201,Stress Level,7
+202,Stress Level,5
+203,Stress Level,5
+204,Stress Level,7
+205,Stress Level,4
+206,Stress Level,5
+207,Stress Level,5
+208,Stress Level,5
+209,Stress Level,5
+210,Stress Level,5
+211,Stress Level,5
+212,Stress Level,5
+213,Stress Level,5
+214,Stress Level,5
+215,Stress Level,5
+216,Stress Level,5
+217,Stress Level,5
+218,Stress Level,5
+219,Stress Level,5
+220,Stress Level,7
+221,Stress Level,4
+222,Stress Level,7
+223,Stress Level,7
+224,Stress Level,7
+225,Stress Level,4
+226,Stress Level,7
+227,Stress Level,4
+228,Stress Level,7
+229,Stress Level,4
+230,Stress Level,7
+231,Stress Level,4
+232,Stress Level,7
+233,Stress Level,4
+234,Stress Level,7
+235,Stress Level,4
+236,Stress Level,7
+237,Stress Level,7
+238,Stress Level,4
+239,Stress Level,7
+240,Stress Level,7
+241,Stress Level,4
+242,Stress Level,7
+243,Stress Level,7
+244,Stress Level,4
+245,Stress Level,7
+246,Stress Level,4
+247,Stress Level,7
+248,Stress Level,7
+249,Stress Level,7
+250,Stress Level,7
+251,Stress Level,6
+252,Stress Level,6
+253,Stress Level,4
+254,Stress Level,4
+255,Stress Level,4
+256,Stress Level,4
+257,Stress Level,4
+258,Stress Level,4
+259,Stress Level,4
+260,Stress Level,4
+261,Stress Level,4
+262,Stress Level,4
+263,Stress Level,4
+264,Stress Level,5
+265,Stress Level,5
+266,Stress Level,8
+267,Stress Level,5
+268,Stress Level,8
+269,Stress Level,8
+270,Stress Level,8
+271,Stress Level,8
+272,Stress Level,8
+273,Stress Level,8
+274,Stress Level,8
+275,Stress Level,8
+276,Stress Level,8
+277,Stress Level,3
+278,Stress Level,3
+279,Stress Level,8
+280,Stress Level,3
+281,Stress Level,8
+282,Stress Level,8
+283,Stress Level,8
+284,Stress Level,8
+285,Stress Level,8
+286,Stress Level,8
+287,Stress Level,8
+288,Stress Level,8
+289,Stress Level,8
+290,Stress Level,8
+291,Stress Level,8
+292,Stress Level,8
+293,Stress Level,8
+294,Stress Level,8
+295,Stress Level,8
+296,Stress Level,8
+297,Stress Level,8
+298,Stress Level,8
+299,Stress Level,3
+300,Stress Level,3
+301,Stress Level,3
+302,Stress Level,3
+303,Stress Level,6
+304,Stress Level,8
+305,Stress Level,8
+306,Stress Level,8
+307,Stress Level,7
+308,Stress Level,7
+309,Stress Level,7
+310,Stress Level,7
+311,Stress Level,7
+312,Stress Level,7
+313,Stress Level,3
+314,Stress Level,3
+315,Stress Level,3
+316,Stress Level,3
+317,Stress Level,3
+318,Stress Level,3
+319,Stress Level,3
+320,Stress Level,3
+321,Stress Level,3
+322,Stress Level,3
+323,Stress Level,3
+324,Stress Level,3
+325,Stress Level,3
+326,Stress Level,3
+327,Stress Level,3
+328,Stress Level,3
+329,Stress Level,3
+330,Stress Level,3
+331,Stress Level,3
+332,Stress Level,3
+333,Stress Level,3
+334,Stress Level,3
+335,Stress Level,3
+336,Stress Level,3
+337,Stress Level,3
+338,Stress Level,3
+339,Stress Level,3
+340,Stress Level,4
+341,Stress Level,4
+342,Stress Level,3
+343,Stress Level,3
+344,Stress Level,3
+345,Stress Level,3
+346,Stress Level,3
+347,Stress Level,3
+348,Stress Level,3
+349,Stress Level,3
+350,Stress Level,3
+351,Stress Level,3
+352,Stress Level,3
+353,Stress Level,3
+354,Stress Level,3
+355,Stress Level,3
+356,Stress Level,3
+357,Stress Level,3
+358,Stress Level,3
+359,Stress Level,3
+360,Stress Level,3
+361,Stress Level,3
+362,Stress Level,3
+363,Stress Level,3
+364,Stress Level,3
+365,Stress Level,3
+366,Stress Level,3
+367,Stress Level,3
+368,Stress Level,3
+369,Stress Level,3
+370,Stress Level,3
+371,Stress Level,3
+372,Stress Level,3
+373,Stress Level,3
+374,Stress Level,3
+1,BMI Category,Overweight
+2,BMI Category,Normal
+3,BMI Category,Normal
+4,BMI Category,Obese
+5,BMI Category,Obese
+6,BMI Category,Obese
+7,BMI Category,Obese
+8,BMI Category,Normal
+9,BMI Category,Normal
+10,BMI Category,Normal
+11,BMI Category,Normal
+12,BMI Category,Normal
+13,BMI Category,Normal
+14,BMI Category,Normal
+15,BMI Category,Normal
+16,BMI Category,Normal
+17,BMI Category,Normal Weight
+18,BMI Category,Normal
+19,BMI Category,Normal Weight
+20,BMI Category,Normal
+21,BMI Category,Normal
+22,BMI Category,Normal
+23,BMI Category,Normal
+24,BMI Category,Normal
+25,BMI Category,Normal
+26,BMI Category,Normal
+27,BMI Category,Normal
+28,BMI Category,Normal
+29,BMI Category,Normal
+30,BMI Category,Normal
+31,BMI Category,Normal Weight
+32,BMI Category,Normal Weight
+33,BMI Category,Normal Weight
+34,BMI Category,Normal
+35,BMI Category,Normal
+36,BMI Category,Normal
+37,BMI Category,Normal
+38,BMI Category,Normal
+39,BMI Category,Normal
+40,BMI Category,Normal
+41,BMI Category,Normal
+42,BMI Category,Normal
+43,BMI Category,Normal
+44,BMI Category,Normal
+45,BMI Category,Normal
+46,BMI Category,Normal
+47,BMI Category,Normal
+48,BMI Category,Normal
+49,BMI Category,Normal
+50,BMI Category,Normal
+51,BMI Category,Normal
+52,BMI Category,Normal
+53,BMI Category,Normal
+54,BMI Category,Normal
+55,BMI Category,Normal
+56,BMI Category,Normal
+57,BMI Category,Normal
+58,BMI Category,Normal
+59,BMI Category,Normal
+60,BMI Category,Normal
+61,BMI Category,Normal
+62,BMI Category,Normal
+63,BMI Category,Normal
+64,BMI Category,Normal
+65,BMI Category,Normal
+66,BMI Category,Normal
+67,BMI Category,Normal Weight
+68,BMI Category,Normal
+69,BMI Category,Overweight
+70,BMI Category,Overweight
+71,BMI Category,Normal
+72,BMI Category,Normal
+73,BMI Category,Normal
+74,BMI Category,Normal
+75,BMI Category,Normal
+76,BMI Category,Normal
+77,BMI Category,Normal
+78,BMI Category,Normal
+79,BMI Category,Normal
+80,BMI Category,Normal
+81,BMI Category,Overweight
+82,BMI Category,Overweight
+83,BMI Category,Overweight
+84,BMI Category,Overweight
+85,BMI Category,Normal Weight
+86,BMI Category,Normal
+87,BMI Category,Normal
+88,BMI Category,Normal
+89,BMI Category,Normal
+90,BMI Category,Normal
+91,BMI Category,Normal
+92,BMI Category,Normal
+93,BMI Category,Normal Weight
+94,BMI Category,Obese
+95,BMI Category,Normal
+96,BMI Category,Normal
+97,BMI Category,Normal
+98,BMI Category,Normal
+99,BMI Category,Normal
+100,BMI Category,Normal
+101,BMI Category,Normal
+102,BMI Category,Normal
+103,BMI Category,Normal
+104,BMI Category,Overweight
+105,BMI Category,Normal
+106,BMI Category,Overweight
+107,BMI Category,Overweight
+108,BMI Category,Normal Weight
+109,BMI Category,Normal Weight
+110,BMI Category,Normal
+111,BMI Category,Normal
+112,BMI Category,Normal
+113,BMI Category,Normal
+114,BMI Category,Normal
+115,BMI Category,Normal
+116,BMI Category,Normal
+117,BMI Category,Normal
+118,BMI Category,Normal
+119,BMI Category,Normal
+120,BMI Category,Normal
+121,BMI Category,Normal
+122,BMI Category,Normal
+123,BMI Category,Normal
+124,BMI Category,Normal
+125,BMI Category,Normal
+126,BMI Category,Normal Weight
+127,BMI Category,Normal
+128,BMI Category,Normal
+129,BMI Category,Normal
+130,BMI Category,Normal
+131,BMI Category,Normal
+132,BMI Category,Normal
+133,BMI Category,Normal
+134,BMI Category,Normal
+135,BMI Category,Normal
+136,BMI Category,Normal
+137,BMI Category,Normal
+138,BMI Category,Normal
+139,BMI Category,Normal
+140,BMI Category,Normal
+141,BMI Category,Normal
+142,BMI Category,Normal
+143,BMI Category,Normal
+144,BMI Category,Normal
+145,BMI Category,Normal
+146,BMI Category,Obese
+147,BMI Category,Normal
+148,BMI Category,Overweight
+149,BMI Category,Normal Weight
+150,BMI Category,Normal Weight
+151,BMI Category,Normal Weight
+152,BMI Category,Normal
+153,BMI Category,Normal
+154,BMI Category,Normal
+155,BMI Category,Normal
+156,BMI Category,Normal
+157,BMI Category,Normal
+158,BMI Category,Normal
+159,BMI Category,Normal
+160,BMI Category,Normal
+161,BMI Category,Normal
+162,BMI Category,Normal Weight
+163,BMI Category,Normal Weight
+164,BMI Category,Normal
+165,BMI Category,Normal
+166,BMI Category,Normal
+167,BMI Category,Normal Weight
+168,BMI Category,Overweight
+169,BMI Category,Overweight
+170,BMI Category,Normal
+171,BMI Category,Normal
+172,BMI Category,Normal
+173,BMI Category,Normal
+174,BMI Category,Normal
+175,BMI Category,Normal
+176,BMI Category,Normal
+177,BMI Category,Normal
+178,BMI Category,Overweight
+179,BMI Category,Normal
+180,BMI Category,Normal
+181,BMI Category,Normal
+182,BMI Category,Normal
+183,BMI Category,Normal
+184,BMI Category,Normal
+185,BMI Category,Overweight
+186,BMI Category,Overweight
+187,BMI Category,Overweight
+188,BMI Category,Overweight
+189,BMI Category,Overweight
+190,BMI Category,Overweight
+191,BMI Category,Overweight
+192,BMI Category,Overweight
+193,BMI Category,Overweight
+194,BMI Category,Overweight
+195,BMI Category,Overweight
+196,BMI Category,Overweight
+197,BMI Category,Overweight
+198,BMI Category,Overweight
+199,BMI Category,Overweight
+200,BMI Category,Overweight
+201,BMI Category,Overweight
+202,BMI Category,Normal
+203,BMI Category,Normal
+204,BMI Category,Normal Weight
+205,BMI Category,Overweight
+206,BMI Category,Normal
+207,BMI Category,Normal
+208,BMI Category,Normal
+209,BMI Category,Normal
+210,BMI Category,Normal
+211,BMI Category,Normal
+212,BMI Category,Normal
+213,BMI Category,Normal
+214,BMI Category,Normal
+215,BMI Category,Normal
+216,BMI Category,Normal
+217,BMI Category,Normal
+218,BMI Category,Normal
+219,BMI Category,Normal
+220,BMI Category,Overweight
+221,BMI Category,Overweight
+222,BMI Category,Overweight
+223,BMI Category,Overweight
+224,BMI Category,Overweight
+225,BMI Category,Overweight
+226,BMI Category,Overweight
+227,BMI Category,Overweight
+228,BMI Category,Overweight
+229,BMI Category,Overweight
+230,BMI Category,Overweight
+231,BMI Category,Overweight
+232,BMI Category,Overweight
+233,BMI Category,Overweight
+234,BMI Category,Overweight
+235,BMI Category,Overweight
+236,BMI Category,Overweight
+237,BMI Category,Overweight
+238,BMI Category,Overweight
+239,BMI Category,Overweight
+240,BMI Category,Overweight
+241,BMI Category,Overweight
+242,BMI Category,Overweight
+243,BMI Category,Overweight
+244,BMI Category,Overweight
+245,BMI Category,Overweight
+246,BMI Category,Overweight
+247,BMI Category,Overweight
+248,BMI Category,Overweight
+249,BMI Category,Overweight
+250,BMI Category,Overweight
+251,BMI Category,Overweight
+252,BMI Category,Overweight
+253,BMI Category,Overweight
+254,BMI Category,Overweight
+255,BMI Category,Overweight
+256,BMI Category,Overweight
+257,BMI Category,Overweight
+258,BMI Category,Overweight
+259,BMI Category,Overweight
+260,BMI Category,Overweight
+261,BMI Category,Overweight
+262,BMI Category,Overweight
+263,BMI Category,Overweight
+264,BMI Category,Overweight
+265,BMI Category,Obese
+266,BMI Category,Overweight
+267,BMI Category,Obese
+268,BMI Category,Overweight
+269,BMI Category,Overweight
+270,BMI Category,Overweight
+271,BMI Category,Overweight
+272,BMI Category,Overweight
+273,BMI Category,Overweight
+274,BMI Category,Overweight
+275,BMI Category,Overweight
+276,BMI Category,Overweight
+277,BMI Category,Obese
+278,BMI Category,Obese
+279,BMI Category,Overweight
+280,BMI Category,Normal
+281,BMI Category,Overweight
+282,BMI Category,Overweight
+283,BMI Category,Overweight
+284,BMI Category,Overweight
+285,BMI Category,Overweight
+286,BMI Category,Overweight
+287,BMI Category,Overweight
+288,BMI Category,Overweight
+289,BMI Category,Overweight
+290,BMI Category,Overweight
+291,BMI Category,Overweight
+292,BMI Category,Overweight
+293,BMI Category,Overweight
+294,BMI Category,Overweight
+295,BMI Category,Overweight
+296,BMI Category,Overweight
+297,BMI Category,Overweight
+298,BMI Category,Overweight
+299,BMI Category,Normal
+300,BMI Category,Normal
+301,BMI Category,Normal
+302,BMI Category,Normal
+303,BMI Category,Normal Weight
+304,BMI Category,Overweight
+305,BMI Category,Overweight
+306,BMI Category,Overweight
+307,BMI Category,Overweight
+308,BMI Category,Overweight
+309,BMI Category,Overweight
+310,BMI Category,Overweight
+311,BMI Category,Overweight
+312,BMI Category,Overweight
+313,BMI Category,Normal
+314,BMI Category,Normal
+315,BMI Category,Normal
+316,BMI Category,Normal
+317,BMI Category,Normal
+318,BMI Category,Normal
+319,BMI Category,Normal
+320,BMI Category,Normal
+321,BMI Category,Normal
+322,BMI Category,Normal
+323,BMI Category,Normal
+324,BMI Category,Normal
+325,BMI Category,Normal
+326,BMI Category,Normal
+327,BMI Category,Normal
+328,BMI Category,Normal
+329,BMI Category,Normal
+330,BMI Category,Normal
+331,BMI Category,Normal
+332,BMI Category,Normal
+333,BMI Category,Normal
+334,BMI Category,Normal
+335,BMI Category,Normal
+336,BMI Category,Normal
+337,BMI Category,Normal
+338,BMI Category,Normal
+339,BMI Category,Normal
+340,BMI Category,Overweight
+341,BMI Category,Overweight
+342,BMI Category,Normal Weight
+343,BMI Category,Normal Weight
+344,BMI Category,Overweight
+345,BMI Category,Overweight
+346,BMI Category,Overweight
+347,BMI Category,Overweight
+348,BMI Category,Overweight
+349,BMI Category,Overweight
+350,BMI Category,Overweight
+351,BMI Category,Overweight
+352,BMI Category,Overweight
+353,BMI Category,Overweight
+354,BMI Category,Overweight
+355,BMI Category,Overweight
+356,BMI Category,Overweight
+357,BMI Category,Overweight
+358,BMI Category,Overweight
+359,BMI Category,Overweight
+360,BMI Category,Overweight
+361,BMI Category,Overweight
+362,BMI Category,Overweight
+363,BMI Category,Overweight
+364,BMI Category,Overweight
+365,BMI Category,Overweight
+366,BMI Category,Overweight
+367,BMI Category,Overweight
+368,BMI Category,Overweight
+369,BMI Category,Overweight
+370,BMI Category,Overweight
+371,BMI Category,Overweight
+372,BMI Category,Overweight
+373,BMI Category,Overweight
+374,BMI Category,Overweight
+1,Blood Pressure,126/83
+2,Blood Pressure,125/80
+3,Blood Pressure,125/80
+4,Blood Pressure,140/90
+5,Blood Pressure,140/90
+6,Blood Pressure,140/90
+7,Blood Pressure,140/90
+8,Blood Pressure,120/80
+9,Blood Pressure,120/80
+10,Blood Pressure,120/80
+11,Blood Pressure,120/80
+12,Blood Pressure,120/80
+13,Blood Pressure,120/80
+14,Blood Pressure,120/80
+15,Blood Pressure,120/80
+16,Blood Pressure,120/80
+17,Blood Pressure,132/87
+18,Blood Pressure,120/80
+19,Blood Pressure,132/87
+20,Blood Pressure,120/80
+21,Blood Pressure,120/80
+22,Blood Pressure,120/80
+23,Blood Pressure,120/80
+24,Blood Pressure,120/80
+25,Blood Pressure,120/80
+26,Blood Pressure,120/80
+27,Blood Pressure,120/80
+28,Blood Pressure,120/80
+29,Blood Pressure,120/80
+30,Blood Pressure,120/80
+31,Blood Pressure,130/86
+32,Blood Pressure,130/86
+33,Blood Pressure,117/76
+34,Blood Pressure,125/80
+35,Blood Pressure,120/80
+36,Blood Pressure,125/80
+37,Blood Pressure,125/80
+38,Blood Pressure,120/80
+39,Blood Pressure,120/80
+40,Blood Pressure,120/80
+41,Blood Pressure,120/80
+42,Blood Pressure,120/80
+43,Blood Pressure,120/80
+44,Blood Pressure,120/80
+45,Blood Pressure,120/80
+46,Blood Pressure,120/80
+47,Blood Pressure,120/80
+48,Blood Pressure,120/80
+49,Blood Pressure,120/80
+50,Blood Pressure,120/80
+51,Blood Pressure,120/80
+52,Blood Pressure,120/80
+53,Blood Pressure,125/80
+54,Blood Pressure,120/80
+55,Blood Pressure,125/80
+56,Blood Pressure,125/80
+57,Blood Pressure,120/80
+58,Blood Pressure,125/80
+59,Blood Pressure,125/80
+60,Blood Pressure,120/80
+61,Blood Pressure,125/80
+62,Blood Pressure,125/80
+63,Blood Pressure,125/80
+64,Blood Pressure,125/80
+65,Blood Pressure,125/80
+66,Blood Pressure,125/80
+67,Blood Pressure,118/76
+68,Blood Pressure,125/80
+69,Blood Pressure,128/85
+70,Blood Pressure,128/85
+71,Blood Pressure,125/80
+72,Blood Pressure,125/80
+73,Blood Pressure,125/80
+74,Blood Pressure,125/80
+75,Blood Pressure,125/80
+76,Blood Pressure,125/80
+77,Blood Pressure,125/80
+78,Blood Pressure,125/80
+79,Blood Pressure,125/80
+80,Blood Pressure,125/80
+81,Blood Pressure,131/86
+82,Blood Pressure,131/86
+83,Blood Pressure,128/84
+84,Blood Pressure,128/84
+85,Blood Pressure,120/80
+86,Blood Pressure,115/75
+87,Blood Pressure,125/80
+88,Blood Pressure,125/80
+89,Blood Pressure,125/80
+90,Blood Pressure,125/80
+91,Blood Pressure,125/80
+92,Blood Pressure,125/80
+93,Blood Pressure,120/80
+94,Blood Pressure,135/88
+95,Blood Pressure,115/75
+96,Blood Pressure,115/75
+97,Blood Pressure,115/75
+98,Blood Pressure,115/75
+99,Blood Pressure,115/75
+100,Blood Pressure,115/75
+101,Blood Pressure,115/75
+102,Blood Pressure,115/75
+103,Blood Pressure,115/75
+104,Blood Pressure,129/84
+105,Blood Pressure,115/75
+106,Blood Pressure,129/84
+107,Blood Pressure,126/83
+108,Blood Pressure,120/80
+109,Blood Pressure,120/80
+110,Blood Pressure,130/85
+111,Blood Pressure,115/75
+112,Blood Pressure,130/85
+113,Blood Pressure,115/75
+114,Blood Pressure,130/85
+115,Blood Pressure,115/75
+116,Blood Pressure,115/75
+117,Blood Pressure,115/75
+118,Blood Pressure,115/75
+119,Blood Pressure,115/75
+120,Blood Pressure,115/75
+121,Blood Pressure,115/75
+122,Blood Pressure,115/75
+123,Blood Pressure,115/75
+124,Blood Pressure,115/75
+125,Blood Pressure,115/75
+126,Blood Pressure,120/80
+127,Blood Pressure,130/85
+128,Blood Pressure,115/75
+129,Blood Pressure,130/85
+130,Blood Pressure,130/85
+131,Blood Pressure,115/75
+132,Blood Pressure,130/85
+133,Blood Pressure,130/85
+134,Blood Pressure,115/75
+135,Blood Pressure,130/85
+136,Blood Pressure,130/85
+137,Blood Pressure,115/75
+138,Blood Pressure,130/85
+139,Blood Pressure,115/75
+140,Blood Pressure,130/85
+141,Blood Pressure,115/75
+142,Blood Pressure,130/85
+143,Blood Pressure,115/75
+144,Blood Pressure,115/75
+145,Blood Pressure,130/85
+146,Blood Pressure,135/88
+147,Blood Pressure,130/85
+148,Blood Pressure,132/87
+149,Blood Pressure,128/85
+150,Blood Pressure,115/78
+151,Blood Pressure,115/78
+152,Blood Pressure,130/85
+153,Blood Pressure,130/85
+154,Blood Pressure,130/85
+155,Blood Pressure,130/85
+156,Blood Pressure,130/85
+157,Blood Pressure,130/85
+158,Blood Pressure,130/85
+159,Blood Pressure,130/85
+160,Blood Pressure,130/85
+161,Blood Pressure,130/85
+162,Blood Pressure,119/77
+163,Blood Pressure,119/77
+164,Blood Pressure,130/85
+165,Blood Pressure,130/85
+166,Blood Pressure,130/85
+167,Blood Pressure,121/79
+168,Blood Pressure,125/82
+169,Blood Pressure,125/82
+170,Blood Pressure,130/85
+171,Blood Pressure,130/85
+172,Blood Pressure,130/85
+173,Blood Pressure,130/85
+174,Blood Pressure,130/85
+175,Blood Pressure,130/85
+176,Blood Pressure,130/85
+177,Blood Pressure,130/85
+178,Blood Pressure,130/85
+179,Blood Pressure,130/85
+180,Blood Pressure,130/85
+181,Blood Pressure,130/85
+182,Blood Pressure,130/85
+183,Blood Pressure,130/85
+184,Blood Pressure,130/85
+185,Blood Pressure,130/85
+186,Blood Pressure,130/85
+187,Blood Pressure,135/90
+188,Blood Pressure,130/85
+189,Blood Pressure,135/90
+190,Blood Pressure,130/85
+191,Blood Pressure,135/90
+192,Blood Pressure,130/85
+193,Blood Pressure,130/85
+194,Blood Pressure,130/85
+195,Blood Pressure,130/85
+196,Blood Pressure,130/85
+197,Blood Pressure,130/85
+198,Blood Pressure,130/85
+199,Blood Pressure,130/85
+200,Blood Pressure,130/85
+201,Blood Pressure,130/85
+202,Blood Pressure,130/85
+203,Blood Pressure,130/85
+204,Blood Pressure,117/76
+205,Blood Pressure,122/80
+206,Blood Pressure,130/85
+207,Blood Pressure,130/85
+208,Blood Pressure,130/85
+209,Blood Pressure,130/85
+210,Blood Pressure,130/85
+211,Blood Pressure,130/85
+212,Blood Pressure,130/85
+213,Blood Pressure,130/85
+214,Blood Pressure,130/85
+215,Blood Pressure,130/85
+216,Blood Pressure,130/85
+217,Blood Pressure,130/85
+218,Blood Pressure,130/85
+219,Blood Pressure,130/85
+220,Blood Pressure,130/85
+221,Blood Pressure,135/90
+222,Blood Pressure,130/85
+223,Blood Pressure,130/85
+224,Blood Pressure,130/85
+225,Blood Pressure,135/90
+226,Blood Pressure,130/85
+227,Blood Pressure,135/90
+228,Blood Pressure,130/85
+229,Blood Pressure,135/90
+230,Blood Pressure,130/85
+231,Blood Pressure,135/90
+232,Blood Pressure,130/85
+233,Blood Pressure,135/90
+234,Blood Pressure,130/85
+235,Blood Pressure,135/90
+236,Blood Pressure,130/85
+237,Blood Pressure,130/85
+238,Blood Pressure,135/90
+239,Blood Pressure,130/85
+240,Blood Pressure,130/85
+241,Blood Pressure,135/90
+242,Blood Pressure,130/85
+243,Blood Pressure,130/85
+244,Blood Pressure,135/90
+245,Blood Pressure,130/85
+246,Blood Pressure,135/90
+247,Blood Pressure,130/85
+248,Blood Pressure,130/85
+249,Blood Pressure,130/85
+250,Blood Pressure,130/85
+251,Blood Pressure,135/90
+252,Blood Pressure,135/90
+253,Blood Pressure,135/90
+254,Blood Pressure,135/90
+255,Blood Pressure,135/90
+256,Blood Pressure,135/90
+257,Blood Pressure,135/90
+258,Blood Pressure,135/90
+259,Blood Pressure,135/90
+260,Blood Pressure,135/90
+261,Blood Pressure,135/90
+262,Blood Pressure,135/90
+263,Blood Pressure,135/90
+264,Blood Pressure,125/82
+265,Blood Pressure,142/92
+266,Blood Pressure,140/95
+267,Blood Pressure,142/92
+268,Blood Pressure,140/95
+269,Blood Pressure,140/95
+270,Blood Pressure,140/95
+271,Blood Pressure,140/95
+272,Blood Pressure,140/95
+273,Blood Pressure,140/95
+274,Blood Pressure,140/95
+275,Blood Pressure,140/95
+276,Blood Pressure,140/95
+277,Blood Pressure,139/91
+278,Blood Pressure,139/91
+279,Blood Pressure,140/95
+280,Blood Pressure,125/80
+281,Blood Pressure,140/95
+282,Blood Pressure,140/95
+283,Blood Pressure,140/95
+284,Blood Pressure,140/95
+285,Blood Pressure,140/95
+286,Blood Pressure,140/95
+287,Blood Pressure,140/95
+288,Blood Pressure,140/95
+289,Blood Pressure,140/95
+290,Blood Pressure,140/95
+291,Blood Pressure,140/95
+292,Blood Pressure,140/95
+293,Blood Pressure,140/95
+294,Blood Pressure,140/95
+295,Blood Pressure,140/95
+296,Blood Pressure,140/95
+297,Blood Pressure,140/95
+298,Blood Pressure,140/95
+299,Blood Pressure,125/80
+300,Blood Pressure,125/80
+301,Blood Pressure,125/80
+302,Blood Pressure,125/80
+303,Blood Pressure,125/82
+304,Blood Pressure,140/95
+305,Blood Pressure,140/95
+306,Blood Pressure,140/95
+307,Blood Pressure,130/85
+308,Blood Pressure,130/85
+309,Blood Pressure,130/85
+310,Blood Pressure,130/85
+311,Blood Pressure,130/85
+312,Blood Pressure,130/85
+313,Blood Pressure,125/80
+314,Blood Pressure,125/80
+315,Blood Pressure,125/80
+316,Blood Pressure,125/80
+317,Blood Pressure,125/80
+318,Blood Pressure,125/80
+319,Blood Pressure,125/80
+320,Blood Pressure,125/80
+321,Blood Pressure,125/80
+322,Blood Pressure,125/80
+323,Blood Pressure,125/80
+324,Blood Pressure,125/80
+325,Blood Pressure,125/80
+326,Blood Pressure,125/80
+327,Blood Pressure,125/80
+328,Blood Pressure,125/80
+329,Blood Pressure,125/80
+330,Blood Pressure,125/80
+331,Blood Pressure,125/80
+332,Blood Pressure,125/80
+333,Blood Pressure,125/80
+334,Blood Pressure,125/80
+335,Blood Pressure,125/80
+336,Blood Pressure,125/80
+337,Blood Pressure,125/80
+338,Blood Pressure,125/80
+339,Blood Pressure,125/80
+340,Blood Pressure,140/95
+341,Blood Pressure,140/95
+342,Blood Pressure,118/75
+343,Blood Pressure,118/75
+344,Blood Pressure,140/95
+345,Blood Pressure,140/95
+346,Blood Pressure,140/95
+347,Blood Pressure,140/95
+348,Blood Pressure,140/95
+349,Blood Pressure,140/95
+350,Blood Pressure,140/95
+351,Blood Pressure,140/95
+352,Blood Pressure,140/95
+353,Blood Pressure,140/95
+354,Blood Pressure,140/95
+355,Blood Pressure,140/95
+356,Blood Pressure,140/95
+357,Blood Pressure,140/95
+358,Blood Pressure,140/95
+359,Blood Pressure,140/95
+360,Blood Pressure,140/95
+361,Blood Pressure,140/95
+362,Blood Pressure,140/95
+363,Blood Pressure,140/95
+364,Blood Pressure,140/95
+365,Blood Pressure,140/95
+366,Blood Pressure,140/95
+367,Blood Pressure,140/95
+368,Blood Pressure,140/95
+369,Blood Pressure,140/95
+370,Blood Pressure,140/95
+371,Blood Pressure,140/95
+372,Blood Pressure,140/95
+373,Blood Pressure,140/95
+374,Blood Pressure,140/95
+1,Heart Rate,77
+2,Heart Rate,75
+3,Heart Rate,75
+4,Heart Rate,85
+5,Heart Rate,85
+6,Heart Rate,85
+7,Heart Rate,82
+8,Heart Rate,70
+9,Heart Rate,70
+10,Heart Rate,70
+11,Heart Rate,70
+12,Heart Rate,70
+13,Heart Rate,70
+14,Heart Rate,70
+15,Heart Rate,70
+16,Heart Rate,70
+17,Heart Rate,80
+18,Heart Rate,70
+19,Heart Rate,80
+20,Heart Rate,70
+21,Heart Rate,70
+22,Heart Rate,70
+23,Heart Rate,70
+24,Heart Rate,70
+25,Heart Rate,70
+26,Heart Rate,70
+27,Heart Rate,70
+28,Heart Rate,70
+29,Heart Rate,70
+30,Heart Rate,70
+31,Heart Rate,78
+32,Heart Rate,78
+33,Heart Rate,69
+34,Heart Rate,72
+35,Heart Rate,70
+36,Heart Rate,72
+37,Heart Rate,72
+38,Heart Rate,70
+39,Heart Rate,70
+40,Heart Rate,70
+41,Heart Rate,70
+42,Heart Rate,70
+43,Heart Rate,70
+44,Heart Rate,70
+45,Heart Rate,70
+46,Heart Rate,70
+47,Heart Rate,70
+48,Heart Rate,70
+49,Heart Rate,70
+50,Heart Rate,70
+51,Heart Rate,70
+52,Heart Rate,70
+53,Heart Rate,72
+54,Heart Rate,70
+55,Heart Rate,72
+56,Heart Rate,72
+57,Heart Rate,70
+58,Heart Rate,72
+59,Heart Rate,72
+60,Heart Rate,70
+61,Heart Rate,72
+62,Heart Rate,72
+63,Heart Rate,72
+64,Heart Rate,72
+65,Heart Rate,72
+66,Heart Rate,72
+67,Heart Rate,68
+68,Heart Rate,72
+69,Heart Rate,76
+70,Heart Rate,76
+71,Heart Rate,72
+72,Heart Rate,72
+73,Heart Rate,72
+74,Heart Rate,72
+75,Heart Rate,72
+76,Heart Rate,72
+77,Heart Rate,72
+78,Heart Rate,72
+79,Heart Rate,72
+80,Heart Rate,72
+81,Heart Rate,81
+82,Heart Rate,81
+83,Heart Rate,70
+84,Heart Rate,70
+85,Heart Rate,70
+86,Heart Rate,68
+87,Heart Rate,65
+88,Heart Rate,65
+89,Heart Rate,65
+90,Heart Rate,65
+91,Heart Rate,65
+92,Heart Rate,65
+93,Heart Rate,70
+94,Heart Rate,84
+95,Heart Rate,68
+96,Heart Rate,68
+97,Heart Rate,68
+98,Heart Rate,68
+99,Heart Rate,68
+100,Heart Rate,68
+101,Heart Rate,68
+102,Heart Rate,68
+103,Heart Rate,68
+104,Heart Rate,74
+105,Heart Rate,68
+106,Heart Rate,74
+107,Heart Rate,77
+108,Heart Rate,68
+109,Heart Rate,68
+110,Heart Rate,68
+111,Heart Rate,68
+112,Heart Rate,68
+113,Heart Rate,68
+114,Heart Rate,68
+115,Heart Rate,68
+116,Heart Rate,68
+117,Heart Rate,68
+118,Heart Rate,68
+119,Heart Rate,68
+120,Heart Rate,68
+121,Heart Rate,68
+122,Heart Rate,68
+123,Heart Rate,68
+124,Heart Rate,68
+125,Heart Rate,68
+126,Heart Rate,70
+127,Heart Rate,68
+128,Heart Rate,68
+129,Heart Rate,68
+130,Heart Rate,68
+131,Heart Rate,68
+132,Heart Rate,68
+133,Heart Rate,68
+134,Heart Rate,68
+135,Heart Rate,68
+136,Heart Rate,68
+137,Heart Rate,68
+138,Heart Rate,68
+139,Heart Rate,68
+140,Heart Rate,68
+141,Heart Rate,68
+142,Heart Rate,68
+143,Heart Rate,68
+144,Heart Rate,68
+145,Heart Rate,68
+146,Heart Rate,84
+147,Heart Rate,68
+148,Heart Rate,80
+149,Heart Rate,75
+150,Heart Rate,67
+151,Heart Rate,67
+152,Heart Rate,68
+153,Heart Rate,68
+154,Heart Rate,68
+155,Heart Rate,68
+156,Heart Rate,68
+157,Heart Rate,68
+158,Heart Rate,68
+159,Heart Rate,68
+160,Heart Rate,68
+161,Heart Rate,68
+162,Heart Rate,73
+163,Heart Rate,73
+164,Heart Rate,68
+165,Heart Rate,68
+166,Heart Rate,70
+167,Heart Rate,72
+168,Heart Rate,72
+169,Heart Rate,72
+170,Heart Rate,70
+171,Heart Rate,70
+172,Heart Rate,70
+173,Heart Rate,70
+174,Heart Rate,70
+175,Heart Rate,70
+176,Heart Rate,70
+177,Heart Rate,70
+178,Heart Rate,72
+179,Heart Rate,70
+180,Heart Rate,70
+181,Heart Rate,70
+182,Heart Rate,70
+183,Heart Rate,70
+184,Heart Rate,70
+185,Heart Rate,78
+186,Heart Rate,78
+187,Heart Rate,65
+188,Heart Rate,72
+189,Heart Rate,65
+190,Heart Rate,72
+191,Heart Rate,65
+192,Heart Rate,72
+193,Heart Rate,72
+194,Heart Rate,72
+195,Heart Rate,72
+196,Heart Rate,72
+197,Heart Rate,72
+198,Heart Rate,72
+199,Heart Rate,72
+200,Heart Rate,72
+201,Heart Rate,72
+202,Heart Rate,70
+203,Heart Rate,70
+204,Heart Rate,69
+205,Heart Rate,68
+206,Heart Rate,70
+207,Heart Rate,70
+208,Heart Rate,70
+209,Heart Rate,70
+210,Heart Rate,70
+211,Heart Rate,70
+212,Heart Rate,70
+213,Heart Rate,70
+214,Heart Rate,70
+215,Heart Rate,70
+216,Heart Rate,70
+217,Heart Rate,70
+218,Heart Rate,70
+219,Heart Rate,70
+220,Heart Rate,72
+221,Heart Rate,65
+222,Heart Rate,72
+223,Heart Rate,72
+224,Heart Rate,72
+225,Heart Rate,65
+226,Heart Rate,72
+227,Heart Rate,65
+228,Heart Rate,72
+229,Heart Rate,65
+230,Heart Rate,72
+231,Heart Rate,65
+232,Heart Rate,72
+233,Heart Rate,65
+234,Heart Rate,72
+235,Heart Rate,65
+236,Heart Rate,72
+237,Heart Rate,72
+238,Heart Rate,65
+239,Heart Rate,72
+240,Heart Rate,72
+241,Heart Rate,65
+242,Heart Rate,72
+243,Heart Rate,72
+244,Heart Rate,65
+245,Heart Rate,72
+246,Heart Rate,65
+247,Heart Rate,72
+248,Heart Rate,78
+249,Heart Rate,72
+250,Heart Rate,72
+251,Heart Rate,65
+252,Heart Rate,65
+253,Heart Rate,65
+254,Heart Rate,65
+255,Heart Rate,65
+256,Heart Rate,65
+257,Heart Rate,65
+258,Heart Rate,65
+259,Heart Rate,65
+260,Heart Rate,65
+261,Heart Rate,65
+262,Heart Rate,65
+263,Heart Rate,65
+264,Heart Rate,75
+265,Heart Rate,83
+266,Heart Rate,75
+267,Heart Rate,83
+268,Heart Rate,75
+269,Heart Rate,75
+270,Heart Rate,75
+271,Heart Rate,75
+272,Heart Rate,75
+273,Heart Rate,75
+274,Heart Rate,75
+275,Heart Rate,75
+276,Heart Rate,75
+277,Heart Rate,86
+278,Heart Rate,86
+279,Heart Rate,75
+280,Heart Rate,65
+281,Heart Rate,75
+282,Heart Rate,75
+283,Heart Rate,75
+284,Heart Rate,75
+285,Heart Rate,75
+286,Heart Rate,75
+287,Heart Rate,75
+288,Heart Rate,75
+289,Heart Rate,75
+290,Heart Rate,75
+291,Heart Rate,75
+292,Heart Rate,75
+293,Heart Rate,75
+294,Heart Rate,75
+295,Heart Rate,75
+296,Heart Rate,75
+297,Heart Rate,75
+298,Heart Rate,75
+299,Heart Rate,65
+300,Heart Rate,65
+301,Heart Rate,65
+302,Heart Rate,65
+303,Heart Rate,72
+304,Heart Rate,75
+305,Heart Rate,75
+306,Heart Rate,75
+307,Heart Rate,72
+308,Heart Rate,72
+309,Heart Rate,72
+310,Heart Rate,72
+311,Heart Rate,72
+312,Heart Rate,72
+313,Heart Rate,65
+314,Heart Rate,65
+315,Heart Rate,65
+316,Heart Rate,65
+317,Heart Rate,65
+318,Heart Rate,65
+319,Heart Rate,65
+320,Heart Rate,65
+321,Heart Rate,65
+322,Heart Rate,65
+323,Heart Rate,65
+324,Heart Rate,65
+325,Heart Rate,65
+326,Heart Rate,65
+327,Heart Rate,65
+328,Heart Rate,65
+329,Heart Rate,65
+330,Heart Rate,65
+331,Heart Rate,65
+332,Heart Rate,65
+333,Heart Rate,65
+334,Heart Rate,65
+335,Heart Rate,65
+336,Heart Rate,65
+337,Heart Rate,65
+338,Heart Rate,65
+339,Heart Rate,65
+340,Heart Rate,72
+341,Heart Rate,72
+342,Heart Rate,65
+343,Heart Rate,65
+344,Heart Rate,68
+345,Heart Rate,68
+346,Heart Rate,68
+347,Heart Rate,68
+348,Heart Rate,68
+349,Heart Rate,68
+350,Heart Rate,68
+351,Heart Rate,68
+352,Heart Rate,68
+353,Heart Rate,68
+354,Heart Rate,68
+355,Heart Rate,68
+356,Heart Rate,68
+357,Heart Rate,68
+358,Heart Rate,68
+359,Heart Rate,68
+360,Heart Rate,68
+361,Heart Rate,68
+362,Heart Rate,68
+363,Heart Rate,68
+364,Heart Rate,68
+365,Heart Rate,68
+366,Heart Rate,68
+367,Heart Rate,68
+368,Heart Rate,68
+369,Heart Rate,68
+370,Heart Rate,68
+371,Heart Rate,68
+372,Heart Rate,68
+373,Heart Rate,68
+374,Heart Rate,68
+1,Daily Steps,4200
+2,Daily Steps,10000
+3,Daily Steps,10000
+4,Daily Steps,3000
+5,Daily Steps,3000
+6,Daily Steps,3000
+7,Daily Steps,3500
+8,Daily Steps,8000
+9,Daily Steps,8000
+10,Daily Steps,8000
+11,Daily Steps,8000
+12,Daily Steps,8000
+13,Daily Steps,8000
+14,Daily Steps,8000
+15,Daily Steps,8000
+16,Daily Steps,8000
+17,Daily Steps,4000
+18,Daily Steps,8000
+19,Daily Steps,4000
+20,Daily Steps,8000
+21,Daily Steps,8000
+22,Daily Steps,8000
+23,Daily Steps,8000
+24,Daily Steps,8000
+25,Daily Steps,8000
+26,Daily Steps,8000
+27,Daily Steps,8000
+28,Daily Steps,8000
+29,Daily Steps,8000
+30,Daily Steps,8000
+31,Daily Steps,4100
+32,Daily Steps,4100
+33,Daily Steps,6800
+34,Daily Steps,5000
+35,Daily Steps,8000
+36,Daily Steps,5000
+37,Daily Steps,5000
+38,Daily Steps,8000
+39,Daily Steps,8000
+40,Daily Steps,8000
+41,Daily Steps,8000
+42,Daily Steps,8000
+43,Daily Steps,8000
+44,Daily Steps,8000
+45,Daily Steps,8000
+46,Daily Steps,8000
+47,Daily Steps,8000
+48,Daily Steps,8000
+49,Daily Steps,8000
+50,Daily Steps,8000
+51,Daily Steps,8000
+52,Daily Steps,8000
+53,Daily Steps,5000
+54,Daily Steps,8000
+55,Daily Steps,5000
+56,Daily Steps,5000
+57,Daily Steps,8000
+58,Daily Steps,5000
+59,Daily Steps,5000
+60,Daily Steps,8000
+61,Daily Steps,5000
+62,Daily Steps,5000
+63,Daily Steps,5000
+64,Daily Steps,5000
+65,Daily Steps,5000
+66,Daily Steps,5000
+67,Daily Steps,7000
+68,Daily Steps,5000
+69,Daily Steps,5500
+70,Daily Steps,5500
+71,Daily Steps,5000
+72,Daily Steps,5000
+73,Daily Steps,5000
+74,Daily Steps,5000
+75,Daily Steps,5000
+76,Daily Steps,5000
+77,Daily Steps,5000
+78,Daily Steps,5000
+79,Daily Steps,5000
+80,Daily Steps,5000
+81,Daily Steps,5200
+82,Daily Steps,5200
+83,Daily Steps,5600
+84,Daily Steps,5600
+85,Daily Steps,8000
+86,Daily Steps,7000
+87,Daily Steps,5000
+88,Daily Steps,5000
+89,Daily Steps,5000
+90,Daily Steps,5000
+91,Daily Steps,5000
+92,Daily Steps,5000
+93,Daily Steps,8000
+94,Daily Steps,3300
+95,Daily Steps,7000
+96,Daily Steps,7000
+97,Daily Steps,7000
+98,Daily Steps,7000
+99,Daily Steps,7000
+100,Daily Steps,7000
+101,Daily Steps,7000
+102,Daily Steps,7000
+103,Daily Steps,7000
+104,Daily Steps,4800
+105,Daily Steps,7000
+106,Daily Steps,4800
+107,Daily Steps,4200
+108,Daily Steps,7000
+109,Daily Steps,7000
+110,Daily Steps,8000
+111,Daily Steps,7000
+112,Daily Steps,8000
+113,Daily Steps,7000
+114,Daily Steps,8000
+115,Daily Steps,7000
+116,Daily Steps,7000
+117,Daily Steps,7000
+118,Daily Steps,7000
+119,Daily Steps,7000
+120,Daily Steps,7000
+121,Daily Steps,7000
+122,Daily Steps,7000
+123,Daily Steps,7000
+124,Daily Steps,7000
+125,Daily Steps,7000
+126,Daily Steps,8000
+127,Daily Steps,8000
+128,Daily Steps,7000
+129,Daily Steps,8000
+130,Daily Steps,8000
+131,Daily Steps,7000
+132,Daily Steps,8000
+133,Daily Steps,8000
+134,Daily Steps,7000
+135,Daily Steps,8000
+136,Daily Steps,8000
+137,Daily Steps,7000
+138,Daily Steps,8000
+139,Daily Steps,7000
+140,Daily Steps,8000
+141,Daily Steps,7000
+142,Daily Steps,8000
+143,Daily Steps,7000
+144,Daily Steps,7000
+145,Daily Steps,8000
+146,Daily Steps,3300
+147,Daily Steps,8000
+148,Daily Steps,4000
+149,Daily Steps,5500
+150,Daily Steps,7500
+151,Daily Steps,7500
+152,Daily Steps,8000
+153,Daily Steps,8000
+154,Daily Steps,8000
+155,Daily Steps,8000
+156,Daily Steps,8000
+157,Daily Steps,8000
+158,Daily Steps,8000
+159,Daily Steps,8000
+160,Daily Steps,8000
+161,Daily Steps,8000
+162,Daily Steps,7300
+163,Daily Steps,7300
+164,Daily Steps,8000
+165,Daily Steps,8000
+166,Daily Steps,8000
+167,Daily Steps,6200
+168,Daily Steps,6000
+169,Daily Steps,6000
+170,Daily Steps,8000
+171,Daily Steps,8000
+172,Daily Steps,8000
+173,Daily Steps,8000
+174,Daily Steps,8000
+175,Daily Steps,8000
+176,Daily Steps,8000
+177,Daily Steps,8000
+178,Daily Steps,6000
+179,Daily Steps,8000
+180,Daily Steps,8000
+181,Daily Steps,8000
+182,Daily Steps,8000
+183,Daily Steps,8000
+184,Daily Steps,8000
+185,Daily Steps,5000
+186,Daily Steps,5000
+187,Daily Steps,6000
+188,Daily Steps,6000
+189,Daily Steps,6000
+190,Daily Steps,6000
+191,Daily Steps,6000
+192,Daily Steps,6000
+193,Daily Steps,6000
+194,Daily Steps,6000
+195,Daily Steps,6000
+196,Daily Steps,6000
+197,Daily Steps,6000
+198,Daily Steps,6000
+199,Daily Steps,6000
+200,Daily Steps,6000
+201,Daily Steps,6000
+202,Daily Steps,8000
+203,Daily Steps,8000
+204,Daily Steps,6800
+205,Daily Steps,6800
+206,Daily Steps,8000
+207,Daily Steps,8000
+208,Daily Steps,8000
+209,Daily Steps,8000
+210,Daily Steps,8000
+211,Daily Steps,8000
+212,Daily Steps,8000
+213,Daily Steps,8000
+214,Daily Steps,8000
+215,Daily Steps,8000
+216,Daily Steps,8000
+217,Daily Steps,8000
+218,Daily Steps,8000
+219,Daily Steps,8000
+220,Daily Steps,6000
+221,Daily Steps,6000
+222,Daily Steps,6000
+223,Daily Steps,6000
+224,Daily Steps,6000
+225,Daily Steps,6000
+226,Daily Steps,6000
+227,Daily Steps,6000
+228,Daily Steps,6000
+229,Daily Steps,6000
+230,Daily Steps,6000
+231,Daily Steps,6000
+232,Daily Steps,6000
+233,Daily Steps,6000
+234,Daily Steps,6000
+235,Daily Steps,6000
+236,Daily Steps,6000
+237,Daily Steps,6000
+238,Daily Steps,6000
+239,Daily Steps,6000
+240,Daily Steps,6000
+241,Daily Steps,6000
+242,Daily Steps,6000
+243,Daily Steps,6000
+244,Daily Steps,6000
+245,Daily Steps,6000
+246,Daily Steps,6000
+247,Daily Steps,6000
+248,Daily Steps,5000
+249,Daily Steps,6000
+250,Daily Steps,6000
+251,Daily Steps,6000
+252,Daily Steps,6000
+253,Daily Steps,6000
+254,Daily Steps,6000
+255,Daily Steps,6000
+256,Daily Steps,6000
+257,Daily Steps,6000
+258,Daily Steps,6000
+259,Daily Steps,6000
+260,Daily Steps,6000
+261,Daily Steps,6000
+262,Daily Steps,6000
+263,Daily Steps,6000
+264,Daily Steps,5500
+265,Daily Steps,3500
+266,Daily Steps,10000
+267,Daily Steps,3500
+268,Daily Steps,10000
+269,Daily Steps,10000
+270,Daily Steps,10000
+271,Daily Steps,10000
+272,Daily Steps,10000
+273,Daily Steps,10000
+274,Daily Steps,10000
+275,Daily Steps,10000
+276,Daily Steps,10000
+277,Daily Steps,3700
+278,Daily Steps,3700
+279,Daily Steps,10000
+280,Daily Steps,5000
+281,Daily Steps,10000
+282,Daily Steps,10000
+283,Daily Steps,10000
+284,Daily Steps,10000
+285,Daily Steps,10000
+286,Daily Steps,10000
+287,Daily Steps,10000
+288,Daily Steps,10000
+289,Daily Steps,10000
+290,Daily Steps,10000
+291,Daily Steps,10000
+292,Daily Steps,10000
+293,Daily Steps,10000
+294,Daily Steps,10000
+295,Daily Steps,10000
+296,Daily Steps,10000
+297,Daily Steps,10000
+298,Daily Steps,10000
+299,Daily Steps,5000
+300,Daily Steps,5000
+301,Daily Steps,5000
+302,Daily Steps,5000
+303,Daily Steps,6000
+304,Daily Steps,10000
+305,Daily Steps,10000
+306,Daily Steps,10000
+307,Daily Steps,6000
+308,Daily Steps,6000
+309,Daily Steps,6000
+310,Daily Steps,6000
+311,Daily Steps,6000
+312,Daily Steps,6000
+313,Daily Steps,5000
+314,Daily Steps,5000
+315,Daily Steps,5000
+316,Daily Steps,5000
+317,Daily Steps,5000
+318,Daily Steps,5000
+319,Daily Steps,5000
+320,Daily Steps,5000
+321,Daily Steps,5000
+322,Daily Steps,5000
+323,Daily Steps,5000
+324,Daily Steps,5000
+325,Daily Steps,5000
+326,Daily Steps,5000
+327,Daily Steps,5000
+328,Daily Steps,5000
+329,Daily Steps,5000
+330,Daily Steps,5000
+331,Daily Steps,5000
+332,Daily Steps,5000
+333,Daily Steps,5000
+334,Daily Steps,5000
+335,Daily Steps,5000
+336,Daily Steps,5000
+337,Daily Steps,5000
+338,Daily Steps,5000
+339,Daily Steps,5000
+340,Daily Steps,5000
+341,Daily Steps,5000
+342,Daily Steps,10000
+343,Daily Steps,10000
+344,Daily Steps,7000
+345,Daily Steps,7000
+346,Daily Steps,7000
+347,Daily Steps,7000
+348,Daily Steps,7000
+349,Daily Steps,7000
+350,Daily Steps,7000
+351,Daily Steps,7000
+352,Daily Steps,7000
+353,Daily Steps,7000
+354,Daily Steps,7000
+355,Daily Steps,7000
+356,Daily Steps,7000
+357,Daily Steps,7000
+358,Daily Steps,7000
+359,Daily Steps,7000
+360,Daily Steps,7000
+361,Daily Steps,7000
+362,Daily Steps,7000
+363,Daily Steps,7000
+364,Daily Steps,7000
+365,Daily Steps,7000
+366,Daily Steps,7000
+367,Daily Steps,7000
+368,Daily Steps,7000
+369,Daily Steps,7000
+370,Daily Steps,7000
+371,Daily Steps,7000
+372,Daily Steps,7000
+373,Daily Steps,7000
+374,Daily Steps,7000
+1,Sleep Disorder,
+2,Sleep Disorder,
+3,Sleep Disorder,
+4,Sleep Disorder,Sleep Apnea
+5,Sleep Disorder,Sleep Apnea
+6,Sleep Disorder,Insomnia
+7,Sleep Disorder,Insomnia
+8,Sleep Disorder,
+9,Sleep Disorder,
+10,Sleep Disorder,
+11,Sleep Disorder,
+12,Sleep Disorder,
+13,Sleep Disorder,
+14,Sleep Disorder,
+15,Sleep Disorder,
+16,Sleep Disorder,
+17,Sleep Disorder,Sleep Apnea
+18,Sleep Disorder,Sleep Apnea
+19,Sleep Disorder,Insomnia
+20,Sleep Disorder,
+21,Sleep Disorder,
+22,Sleep Disorder,
+23,Sleep Disorder,
+24,Sleep Disorder,
+25,Sleep Disorder,
+26,Sleep Disorder,
+27,Sleep Disorder,
+28,Sleep Disorder,
+29,Sleep Disorder,
+30,Sleep Disorder,
+31,Sleep Disorder,Sleep Apnea
+32,Sleep Disorder,Insomnia
+33,Sleep Disorder,
+34,Sleep Disorder,
+35,Sleep Disorder,
+36,Sleep Disorder,
+37,Sleep Disorder,
+38,Sleep Disorder,
+39,Sleep Disorder,
+40,Sleep Disorder,
+41,Sleep Disorder,
+42,Sleep Disorder,
+43,Sleep Disorder,
+44,Sleep Disorder,
+45,Sleep Disorder,
+46,Sleep Disorder,
+47,Sleep Disorder,
+48,Sleep Disorder,
+49,Sleep Disorder,
+50,Sleep Disorder,Sleep Apnea
+51,Sleep Disorder,
+52,Sleep Disorder,
+53,Sleep Disorder,
+54,Sleep Disorder,
+55,Sleep Disorder,
+56,Sleep Disorder,
+57,Sleep Disorder,
+58,Sleep Disorder,
+59,Sleep Disorder,
+60,Sleep Disorder,
+61,Sleep Disorder,
+62,Sleep Disorder,
+63,Sleep Disorder,
+64,Sleep Disorder,
+65,Sleep Disorder,
+66,Sleep Disorder,
+67,Sleep Disorder,
+68,Sleep Disorder,Insomnia
+69,Sleep Disorder,
+70,Sleep Disorder,
+71,Sleep Disorder,
+72,Sleep Disorder,
+73,Sleep Disorder,
+74,Sleep Disorder,
+75,Sleep Disorder,
+76,Sleep Disorder,
+77,Sleep Disorder,
+78,Sleep Disorder,
+79,Sleep Disorder,
+80,Sleep Disorder,
+81,Sleep Disorder,Sleep Apnea
+82,Sleep Disorder,Sleep Apnea
+83,Sleep Disorder,
+84,Sleep Disorder,
+85,Sleep Disorder,
+86,Sleep Disorder,
+87,Sleep Disorder,
+88,Sleep Disorder,
+89,Sleep Disorder,
+90,Sleep Disorder,
+91,Sleep Disorder,
+92,Sleep Disorder,
+93,Sleep Disorder,
+94,Sleep Disorder,Sleep Apnea
+95,Sleep Disorder,Insomnia
+96,Sleep Disorder,
+97,Sleep Disorder,
+98,Sleep Disorder,
+99,Sleep Disorder,
+100,Sleep Disorder,
+101,Sleep Disorder,
+102,Sleep Disorder,
+103,Sleep Disorder,
+104,Sleep Disorder,Sleep Apnea
+105,Sleep Disorder,Sleep Apnea
+106,Sleep Disorder,Insomnia
+107,Sleep Disorder,
+108,Sleep Disorder,
+109,Sleep Disorder,
+110,Sleep Disorder,
+111,Sleep Disorder,
+112,Sleep Disorder,
+113,Sleep Disorder,
+114,Sleep Disorder,
+115,Sleep Disorder,
+116,Sleep Disorder,
+117,Sleep Disorder,
+118,Sleep Disorder,
+119,Sleep Disorder,
+120,Sleep Disorder,
+121,Sleep Disorder,
+122,Sleep Disorder,
+123,Sleep Disorder,
+124,Sleep Disorder,
+125,Sleep Disorder,
+126,Sleep Disorder,
+127,Sleep Disorder,
+128,Sleep Disorder,
+129,Sleep Disorder,
+130,Sleep Disorder,
+131,Sleep Disorder,
+132,Sleep Disorder,
+133,Sleep Disorder,
+134,Sleep Disorder,
+135,Sleep Disorder,
+136,Sleep Disorder,
+137,Sleep Disorder,
+138,Sleep Disorder,
+139,Sleep Disorder,
+140,Sleep Disorder,
+141,Sleep Disorder,
+142,Sleep Disorder,
+143,Sleep Disorder,
+144,Sleep Disorder,
+145,Sleep Disorder,Sleep Apnea
+146,Sleep Disorder,Sleep Apnea
+147,Sleep Disorder,Insomnia
+148,Sleep Disorder,Insomnia
+149,Sleep Disorder,
+150,Sleep Disorder,
+151,Sleep Disorder,
+152,Sleep Disorder,
+153,Sleep Disorder,
+154,Sleep Disorder,
+155,Sleep Disorder,
+156,Sleep Disorder,
+157,Sleep Disorder,
+158,Sleep Disorder,
+159,Sleep Disorder,
+160,Sleep Disorder,
+161,Sleep Disorder,
+162,Sleep Disorder,
+163,Sleep Disorder,
+164,Sleep Disorder,
+165,Sleep Disorder,
+166,Sleep Disorder,Insomnia
+167,Sleep Disorder,
+168,Sleep Disorder,
+169,Sleep Disorder,
+170,Sleep Disorder,
+171,Sleep Disorder,
+172,Sleep Disorder,
+173,Sleep Disorder,
+174,Sleep Disorder,
+175,Sleep Disorder,
+176,Sleep Disorder,
+177,Sleep Disorder,
+178,Sleep Disorder,Insomnia
+179,Sleep Disorder,
+180,Sleep Disorder,
+181,Sleep Disorder,
+182,Sleep Disorder,
+183,Sleep Disorder,
+184,Sleep Disorder,
+185,Sleep Disorder,Sleep Apnea
+186,Sleep Disorder,Sleep Apnea
+187,Sleep Disorder,Insomnia
+188,Sleep Disorder,Insomnia
+189,Sleep Disorder,Insomnia
+190,Sleep Disorder,Insomnia
+191,Sleep Disorder,Insomnia
+192,Sleep Disorder,Insomnia
+193,Sleep Disorder,Insomnia
+194,Sleep Disorder,Insomnia
+195,Sleep Disorder,Insomnia
+196,Sleep Disorder,Insomnia
+197,Sleep Disorder,Insomnia
+198,Sleep Disorder,Insomnia
+199,Sleep Disorder,Insomnia
+200,Sleep Disorder,Insomnia
+201,Sleep Disorder,Insomnia
+202,Sleep Disorder,Insomnia
+203,Sleep Disorder,Insomnia
+204,Sleep Disorder,
+205,Sleep Disorder,
+206,Sleep Disorder,
+207,Sleep Disorder,
+208,Sleep Disorder,
+209,Sleep Disorder,
+210,Sleep Disorder,
+211,Sleep Disorder,
+212,Sleep Disorder,
+213,Sleep Disorder,
+214,Sleep Disorder,
+215,Sleep Disorder,
+216,Sleep Disorder,
+217,Sleep Disorder,
+218,Sleep Disorder,
+219,Sleep Disorder,Sleep Apnea
+220,Sleep Disorder,Sleep Apnea
+221,Sleep Disorder,Insomnia
+222,Sleep Disorder,Insomnia
+223,Sleep Disorder,Insomnia
+224,Sleep Disorder,Insomnia
+225,Sleep Disorder,Insomnia
+226,Sleep Disorder,Insomnia
+227,Sleep Disorder,Insomnia
+228,Sleep Disorder,Insomnia
+229,Sleep Disorder,Insomnia
+230,Sleep Disorder,Insomnia
+231,Sleep Disorder,Insomnia
+232,Sleep Disorder,Insomnia
+233,Sleep Disorder,Insomnia
+234,Sleep Disorder,Insomnia
+235,Sleep Disorder,Insomnia
+236,Sleep Disorder,Insomnia
+237,Sleep Disorder,Insomnia
+238,Sleep Disorder,Insomnia
+239,Sleep Disorder,Insomnia
+240,Sleep Disorder,Insomnia
+241,Sleep Disorder,Insomnia
+242,Sleep Disorder,Insomnia
+243,Sleep Disorder,Insomnia
+244,Sleep Disorder,Insomnia
+245,Sleep Disorder,Insomnia
+246,Sleep Disorder,Insomnia
+247,Sleep Disorder,Insomnia
+248,Sleep Disorder,Insomnia
+249,Sleep Disorder,
+250,Sleep Disorder,
+251,Sleep Disorder,Insomnia
+252,Sleep Disorder,Insomnia
+253,Sleep Disorder,Insomnia
+254,Sleep Disorder,Insomnia
+255,Sleep Disorder,Insomnia
+256,Sleep Disorder,Insomnia
+257,Sleep Disorder,Insomnia
+258,Sleep Disorder,Insomnia
+259,Sleep Disorder,Insomnia
+260,Sleep Disorder,Insomnia
+261,Sleep Disorder,Insomnia
+262,Sleep Disorder,
+263,Sleep Disorder,
+264,Sleep Disorder,
+265,Sleep Disorder,Insomnia
+266,Sleep Disorder,Sleep Apnea
+267,Sleep Disorder,Insomnia
+268,Sleep Disorder,
+269,Sleep Disorder,Sleep Apnea
+270,Sleep Disorder,Sleep Apnea
+271,Sleep Disorder,Sleep Apnea
+272,Sleep Disorder,Sleep Apnea
+273,Sleep Disorder,Sleep Apnea
+274,Sleep Disorder,Sleep Apnea
+275,Sleep Disorder,Sleep Apnea
+276,Sleep Disorder,Sleep Apnea
+277,Sleep Disorder,Sleep Apnea
+278,Sleep Disorder,Sleep Apnea
+279,Sleep Disorder,Insomnia
+280,Sleep Disorder,
+281,Sleep Disorder,
+282,Sleep Disorder,Sleep Apnea
+283,Sleep Disorder,Sleep Apnea
+284,Sleep Disorder,Sleep Apnea
+285,Sleep Disorder,Sleep Apnea
+286,Sleep Disorder,Sleep Apnea
+287,Sleep Disorder,Sleep Apnea
+288,Sleep Disorder,Sleep Apnea
+289,Sleep Disorder,Sleep Apnea
+290,Sleep Disorder,Sleep Apnea
+291,Sleep Disorder,Sleep Apnea
+292,Sleep Disorder,Sleep Apnea
+293,Sleep Disorder,Sleep Apnea
+294,Sleep Disorder,Sleep Apnea
+295,Sleep Disorder,Sleep Apnea
+296,Sleep Disorder,Sleep Apnea
+297,Sleep Disorder,Sleep Apnea
+298,Sleep Disorder,Sleep Apnea
+299,Sleep Disorder,
+300,Sleep Disorder,
+301,Sleep Disorder,
+302,Sleep Disorder,
+303,Sleep Disorder,
+304,Sleep Disorder,Sleep Apnea
+305,Sleep Disorder,Sleep Apnea
+306,Sleep Disorder,Sleep Apnea
+307,Sleep Disorder,Insomnia
+308,Sleep Disorder,Insomnia
+309,Sleep Disorder,Insomnia
+310,Sleep Disorder,Insomnia
+311,Sleep Disorder,Insomnia
+312,Sleep Disorder,Insomnia
+313,Sleep Disorder,
+314,Sleep Disorder,
+315,Sleep Disorder,
+316,Sleep Disorder,Insomnia
+317,Sleep Disorder,
+318,Sleep Disorder,
+319,Sleep Disorder,
+320,Sleep Disorder,
+321,Sleep Disorder,
+322,Sleep Disorder,
+323,Sleep Disorder,
+324,Sleep Disorder,
+325,Sleep Disorder,
+326,Sleep Disorder,
+327,Sleep Disorder,
+328,Sleep Disorder,
+329,Sleep Disorder,
+330,Sleep Disorder,
+331,Sleep Disorder,
+332,Sleep Disorder,
+333,Sleep Disorder,
+334,Sleep Disorder,
+335,Sleep Disorder,
+336,Sleep Disorder,
+337,Sleep Disorder,
+338,Sleep Disorder,
+339,Sleep Disorder,
+340,Sleep Disorder,Sleep Apnea
+341,Sleep Disorder,Sleep Apnea
+342,Sleep Disorder,
+343,Sleep Disorder,
+344,Sleep Disorder,
+345,Sleep Disorder,Sleep Apnea
+346,Sleep Disorder,Sleep Apnea
+347,Sleep Disorder,Sleep Apnea
+348,Sleep Disorder,Sleep Apnea
+349,Sleep Disorder,Sleep Apnea
+350,Sleep Disorder,Sleep Apnea
+351,Sleep Disorder,Sleep Apnea
+352,Sleep Disorder,Sleep Apnea
+353,Sleep Disorder,Sleep Apnea
+354,Sleep Disorder,Sleep Apnea
+355,Sleep Disorder,Sleep Apnea
+356,Sleep Disorder,Sleep Apnea
+357,Sleep Disorder,Sleep Apnea
+358,Sleep Disorder,Sleep Apnea
+359,Sleep Disorder,
+360,Sleep Disorder,
+361,Sleep Disorder,Sleep Apnea
+362,Sleep Disorder,Sleep Apnea
+363,Sleep Disorder,Sleep Apnea
+364,Sleep Disorder,Sleep Apnea
+365,Sleep Disorder,Sleep Apnea
+366,Sleep Disorder,Sleep Apnea
+367,Sleep Disorder,Sleep Apnea
+368,Sleep Disorder,Sleep Apnea
+369,Sleep Disorder,Sleep Apnea
+370,Sleep Disorder,Sleep Apnea
+371,Sleep Disorder,Sleep Apnea
+372,Sleep Disorder,Sleep Apnea
+373,Sleep Disorder,Sleep Apnea
+374,Sleep Disorder,Sleep Apnea
