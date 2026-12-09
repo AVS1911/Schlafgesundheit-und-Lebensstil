@@ -62,6 +62,7 @@ Dazu werden folgende Unterfragen untersucht:
 ## Verwendete Python-Bibliotheken
 
 - Pandas
+- Matplotlib
 
 ## Gruppenmitglieder
 
